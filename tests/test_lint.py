@@ -61,6 +61,16 @@ class FauxPositifs(unittest.TestCase):
     def test_vise_et_notamment_dans_les_visas(self):
         self.assertClean("Vu le code de l'environnement, notamment le texte visé à son article L. 120-1 ;")
 
+    def test_intitule_officiel_acte_europeen_dans_les_visas(self):
+        self.assertClean("Vu le règlement (UE) n° 1024/2012 abrogeant la décision 2008/49/CE "
+                         "de la Commission (« règlement IMI ») ;")
+        self.assertIn("parentheses", regles("Les gestionnaires (collectivités) déclarent les travaux."))
+
+    def test_sigles_et_parentheses_non_officiels_dans_les_visas(self):
+        self.assertIn("sigle", regles("Vu l'avis de la CNIL en date du 3 mars 2026 ;"))
+        self.assertIn("parentheses", regles("Vu le décret n° 2020-1 (abrogé) ;"))
+        self.assertIn("sigle", regles("Vu le règlement (UE) n° 1/2000 et l'avis de la CNIL ;"))
+
     def test_articles_de_code_et_chiffres_romains(self):
         self.assertClean("Le I de l'article L. 731-1-1 et l'article LO 111-7-1 sont applicables.")
 
@@ -189,6 +199,13 @@ class Structure(unittest.TestCase):
     def test_codes_par_ordre_alphabetique_du_nom(self):
         visas = "Vu le code de l'environnement ;\nVu le code pénal ;\nVu le code de la sécurité sociale ;"
         self.assertEqual(L.structure(self.decret([self.EXEC], visas)), [])
+
+    def test_ordre_des_codes_accentues(self):
+        codes = ["Vu le code de l’éducation ;", "Vu le code de l'environnement ;",
+                 "Vu le code pénal ;", "Vu le code des pensions militaires d'invalidité ;"]
+        self.assertEqual(L.structure(self.decret([self.EXEC], "\n".join(codes))), [])
+        codes[0], codes[1] = codes[1], codes[0]
+        self.assertIn("structure-ordre-visas", regles(self.decret([self.EXEC], "\n".join(codes))))
 
     def test_consultations_apres_les_textes_puis_conseil_d_etat(self):
         visas = ("Vu la Constitution ;\nVu le code des transports ;\nVu l'avis du conseil en date du 3 mars 2026 ;\n"

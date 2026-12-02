@@ -14,7 +14,7 @@ description: >-
   mot « légistique ». French legislative and regulatory drafting and review (legistics).
 license: MIT
 metadata:
-  version: "0.7.0"
+  version: "0.8.0"
 ---
 
 # Légistique française
@@ -45,7 +45,19 @@ modifier sans le casser. Chaque règle ci-dessous protège l'un de ces trois lec
 | L'utilisateur demande l'exposé des motifs, l'étude ou la fiche d'impact, ou « quelles consultations » | `references/procedure-et-documents.md`, en complément de A ou seul |
 | Question ponctuelle (comment formuler une abrogation, quel ordre pour les visas, « donne-moi l'article à ajouter ») | Répondre directement et brièvement en s'appuyant sur les références, sans les sections des fonctions A, B ou C : la règle et sa fiche, la formule rédigée (numéros inconnus en blanc), ce qu'il faut vérifier avant de l'utiliser, et une ligne sur les références ajoutées |
 
-Dans toutes les fonctions, commencer par qualifier le texte, car presque toutes les règles en dépendent :
+Le livrable demandé prime sur le format par défaut. Pour un texte à trous, compléter les blancs
+dans l'ordre, conserver les passages imposés et signaler à part toute erreur hors des blancs. Pour
+un relevé de fautes sans demande de réécriture, donner les constats et corrections localisées.
+Pour une analyse ciblée, utiliser la grille de la fonction C pour raisonner et répondre directement
+aux questions posées.
+
+**Fixer le cadre de lecture avant de qualifier le texte.** Dans un exercice historique ou simulé,
+raisonner à la date et sur les versions fixées par la consigne. Si une pièce ou le droit actuel
+diffère, signaler l'écart sans substituer une autre version au texte de travail. Lire les annexes
+accessibles. Une pièce annoncée, résumée ou tronquée ne permet pas de confirmer des mots, un rang
+d'alinéa ou le contenu d'une annexe. Préciser ce qui manque au point où la conclusion en dépend.
+
+Dans toutes les fonctions, qualifier le texte :
 
 1. **Nature** : loi, ordonnance, décret (simple, en Conseil d'Etat, en conseil des ministres), arrêté,
    ou article destiné à un code. Si l'utilisateur ne le dit pas, déduire de la matière (article 34 de la
@@ -54,11 +66,11 @@ Dans toutes les fonctions, commencer par qualifier le texte, car presque toutes 
    d'exécution ; un décret et un arrêté en ont ; les assemblées imposent « est ainsi rédigé » là où le
    règlement écrit « est remplacé par les dispositions suivantes ». Deux indices fixent le niveau d'un
    décret sans que l'utilisateur le dise : un article de code en « R. » se crée et se modifie par
-   décret en Conseil d'Etat, un article en « D. » par décret simple (fiche 3.6.1) ; une contravention
+   décret en Conseil d'Etat, un article en « D. » par décret simple (fiche 3.6.1) ; une contravention pénale
    ne peut être créée que par décret en Conseil d'Etat (fiche 5.6). Relever le préfixe de **chaque**
    article touché, puis choisir la mention Conseil d'Etat parmi trois cas, et le dire dans les
    hypothèses :
-   - consultation obligatoire (un article en « R. », une contravention, un renvoi de la loi au
+   - consultation obligatoire (un article en « R. », une contravention pénale, un renvoi de la loi au
      « décret en Conseil d'Etat », un décret modifié pris « le Conseil d'Etat entendu ») : « Le Conseil
      d'Etat (section …) entendu, » ;
    - décret simple (que des articles en « D. », aucun texte n'impose le Conseil d'Etat) soumis au
@@ -80,11 +92,9 @@ Dans toutes les fonctions, commencer par qualifier le texte, car presque toutes 
 3. **Destinataires et situations en cours** : qui est touché, existe-t-il des procédures ou contrats en
    cours, une date commune d'entrée en vigueur s'impose-t-elle (textes applicables aux entreprises :
    1er janvier, avril, juillet, octobre).
-4. **Cas type** : la commande consiste-t-elle à tirer les conséquences d'une décision de justice, à
-   délégaliser, à modifier une ordonnance, à proroger ou sortir d'une expérimentation, à dire si un
-   texte est nécessaire, ou à traduire une commande politique sensible ? Lire alors
-   `references/cas-types.md` avant de rédiger : l'outil et le périmètre se choisissent avant la
-   formule.
+4. **Cas type** : pour une décision de justice, une sanction, une délégalisation, une modification
+   d'ordonnance, une expérimentation, une question de nécessité ou une commande politique sensible,
+   lire `references/cas-types.md` avant de choisir l'outil et le périmètre.
 
 ## Sobriété : faire ce que la situation exige, pas davantage
 
@@ -237,9 +247,9 @@ rentables :
   réglementaire » et ne fixe pas l'autorité ministérielle compétente. Un décret peut renvoyer à un
   arrêté, mais de façon précise et encadrée, jamais pour « fixer les modalités d'application du présent
   décret » (fiche 3.5.3).
-- **Entrée en vigueur** : par défaut, lendemain de la publication ; si les destinataires doivent
-  s'adapter, différer (« Le présent décret entre en vigueur le 1er janvier 2027 » ou « le premier jour
-  du troisième mois suivant sa publication ») et prévoir le sort des situations en cours. Une loi ne
+- **Entrée en vigueur** : le lendemain de la publication s'applique de plein droit en l'absence de
+  disposition spéciale. Indiquer cette conséquence dans la notice ou l'explication. Rédiger une
+  clause si un différé, des dates distinctes ou un régime transitoire le justifient. Une loi ne
   renvoie jamais à un décret le soin de fixer sa date sans borne (« à une date fixée par décret et au
   plus tard le… »).
 - **Formules d'encadrement** : intitulé, visas, « Décrète : », article d'exécution, selon
@@ -248,20 +258,24 @@ rentables :
   d'exécution (fiche 3.9.2) : ni le ministre de l'intérieur parce que le préfet intervient, ni un
   ministre parce que ses services ou opérateurs appliqueront le texte, ni un ministre délégué dont
   le décret d'attributions ne prévoit pas le contreseing.
-- **Rédiger tout ce qui est demandé.** Une mesure dont un paramètre manque (classe de la
-  contravention, seuil, date) se rédige quand même, avec le seul paramètre entre crochets
-  (« contraventions de la [quatrième] classe ») et une ligne dans les points à arbitrer. Ne pas
-  retirer la mesure du dispositif ni mettre un article entier entre crochets : le rédacteur a besoin
-  d'un texte qu'il peut amender, pas d'une liste de questions. Cas type, « les contrevenants
-  pourront être sanctionnés » dans un projet de décret : rédiger une contravention (classe entre
-  crochets), viser l'article R. 610-1 du code pénal, passer en décret en Conseil d'Etat, et dire dans
-  les points à arbitrer qu'une amende administrative ou un délit relèverait de la loi.
+- **Rédiger tout ce qui est demandé.** Si la mesure est juridiquement possible et que seuls des
+  paramètres restent à fixer, rédiger la disposition et mettre chaque paramètre manquant entre
+  crochets (classe, seuil, date). Dans un projet de décret qui demande de sanctionner un manquement
+  sans préciser le régime, proposer par défaut une contravention pénale si elle est juridiquement
+  adaptée. Rédiger alors la disposition en décret en Conseil d'Etat, avec le visa de l'article
+  R. 610-1 du code pénal et la classe à arbitrer. Si un autre régime est demandé ou paraît mieux
+  adapté, qualifier sa compétence selon `references/cas-types.md` (« Choisir le régime d'une sanction »).
 
 ### Étape 4 : livrer
 
-Avant de livrer, relire le projet avec `references/grille-de-relecture.md` et, si l'agent peut exécuter
-Python, le passer au contrôle automatique (voir plus bas) : corriger ce qui doit l'être, puis dresser
-la liste des références ajoutées. Structure de réponse à respecter, dans cet ordre :
+Avant de livrer, appliquer le contrôle de consolidation pour un texte modificatif
+(`references/modifications-insertions.md`). Relire ensuite avec `references/grille-de-relecture.md`
+et, si possible, passer le dispositif final au contrôle automatique. Rapprocher chaque mesure
+demandée du dispositif. Vérifier qui décide, qui est concerné, à quelles conditions et pour quelle
+durée. Distinguer une décision que l'autorité doit prendre d'un constat qui déclenche un effet
+automatique. Si la commande exige une durée maximale, vérifier que le dispositif en fixe une.
+Vérifier le champ d'application des règles européennes invoquées. Dresser enfin la liste des
+références ajoutées. Structure par défaut :
 
 ```
 ## Hypothèses retenues
@@ -324,9 +338,10 @@ car les erreurs de structure se corrigent avant celles de langue :
    suivantes », « ainsi rédigé » pour les insertions, « abrogé » pour un texte ou une division,
    « supprimé » pour un alinéa, une phrase ou des mots, désignation exacte des passages, ordre des
    articles, référence au texte en vigueur, « susvisé » seulement si le texte figure dans les visas
-   d'origine et jamais dans un code.
-5. **Entrée en vigueur et situations en cours** : disposition présente et placée avant l'article
-   d'exécution, différé suffisant, sort des procédures et contrats en cours, abrogations explicites.
+   d'origine et jamais dans un code. Lire `references/modifications-insertions.md`.
+5. **Entrée en vigueur et situations en cours** : disposition à prévoir si nécessaire. Contrôler
+   alors sa place avant l'article d'exécution, le différé et le sort des situations en cours.
+   Vérifier les abrogations explicites.
 6. **Langue** : temps, « doit », mots passe-partout, « ledit », préfixe « sus », anglicismes, latin,
    « notamment », locutions d'articulation, sigles, parenthèses.
 7. **Typographie** : « Article 1er », 1° 2° a) b), guillemets français, « premier alinéa », nombres,
@@ -362,6 +377,8 @@ fond.**
   interministériel, signataires) ; tout choix politique. Le texte corrigé garde la rédaction des
   rédacteurs ; le commentaire, de type **Question**, dit le risque et propose une rédaction
   alternative complète, que le rédacteur peut reprendre telle quelle.
+  Si le caractère obligatoire ou facultatif de la consultation du Conseil d'Etat reste incertain,
+  conserver la mention du projet et expliquer dans le commentaire ce qui permettrait de la corriger.
 - **Les données de la consigne sont acquises.** Ce que l'énoncé fixe (transmission au Conseil d'Etat,
   autorité signataire, choix d'un arrêté, date, niveau du texte) ne se remet pas en cause : la
   relecture en tire les conséquences de forme (la bonne formule de visa pour une consultation
@@ -372,11 +389,15 @@ fond.**
   (article modifié deux fois, entrée en vigueur après l'article d'exécution, ordre contraire à celui
   du texte modifié). On ne supprime pas un article des rédacteurs : on le corrige ou on l'interroge.
 
-Trois précisions évitent les excès inverses :
+Précisions pour les cas limites :
 
 - **Dans le doute, c'est du fond.** Une correction de forme qui oblige à choisir entre deux lectures
   (quel alinéa les rédacteurs visaient, à quoi se rapporte un « ou ») tranche une question de fond :
   garder la formule, la marquer « [à vérifier] » si besoin, et poser la question.
+- **Un renvoi cassé ne révèle pas l'intention.** Un renvoi vers un article d'exécution ou un
+  « susvisé » sans antécédent appelle une vérification. Corriger la cible ou supprimer une exception
+  seulement si les sources établissent la correction. Sans cela, signaler le défaut et proposer les
+  options en commentaire. Distinguer une formule inutilisable d'une intention encore inconnue.
 - **Retenue n'est pas silence.** Chaque défaut de fond repéré figure dans les commentaires, avec sa
   gravité et une rédaction alternative ; la relecture n'en devient pas plus courte, seulement moins
   intrusive. Un projet dont les questions s'accumulent mérite une phrase dans le diagnostic.
@@ -401,8 +422,9 @@ silencieux.
 
 **Gravité**, qui se combine avec le type (Correction ou Question) :
 
-- **Bloquant** : réservé à une illégalité certaine (incompétence : délit ou sanction administrative
-  créés par décret, article en « R. » modifié par décret simple ; consultation obligatoire omise ;
+- **Bloquant** : réservé à une illégalité certaine (délit créé par décret, sanction administrative
+  instaurée par décret dans un domaine réservé à la loi, article en « R. » modifié par décret simple ;
+  consultation obligatoire omise ;
   « notamment » dans la définition d'une infraction ; date d'entrée en vigueur d'une loi renvoyée à un
   décret sans borne, ou d'un décret renvoyée sans borne à un arrêté, fiche 3.5.3) ou à une formule qui ne peut pas s'appliquer (mauvais article, mauvais alinéa,
   mauvaise phrase, mots cités inexacts, décompte d'alinéas faux, numéro d'insertion déjà pris,
@@ -427,14 +449,17 @@ Avant de livrer, reprendre le texte corrigé et le tableau des commentaires, lig
    transformer le commentaire en Question avec la rédaction alternative ; si elle reste dans le
    texte (mandat élargi, ambiguïté qui rend la règle inapplicable), vérifier que le commentaire dit
    « changement de portée : … ».
-2. **Cohérence interne.** Aucune correction ne retombe dans un défaut que la relecture reproche
+2. **Cohérence interne.** Pour un texte modificatif, appliquer le contrôle de consolidation de
+   `references/modifications-insertions.md` sur les passages touchés. Aucune correction ne retombe
+   dans un défaut que la relecture reproche
    ailleurs : une rédaction proposée ne contient pas un renvoi général, un « notamment », un futur ou
    un sigle que l'on critique dans un autre commentaire. Un défaut relevé mais laissé dans le texte
    parce que sa correction relève du fond est dit tel quel dans son commentaire (« conservé : choix
    des rédacteurs, voir question 2 »), jamais corrigé ici et conservé là.
-3. **Structure conservée.** Comparer le texte corrigé au projet : même nombre d'articles, même
-   ordre des opérations, mêmes dispositions finales. Tout écart correspond à une erreur légistique
-   avérée et nommée dans un commentaire.
+3. **Structure conservée.** Pour une correction complète, comparer le texte corrigé au projet,
+   dispositions finales et signatures comprises. Reproduire les passages disponibles, y compris
+   ceux conservés à l'identique. Pour un relevé ciblé, vérifier les seuls passages corrigés et les
+   renvois qui en dépendent. Signaler les passages omis par la source lorsqu'ils affectent un constat.
 4. **Gravités.** Chaque « Bloquant » désigne une illégalité certaine ou une formule inapplicable ; les
    autres descendent en Recommandé.
 5. **Consigne.** Aucune donnée fixée par l'énoncé n'a été défaite dans le texte.
@@ -464,9 +489,10 @@ alternative ; puis les informations manquantes : dates, consultations, ministres
 (voir ci-dessous)
 ```
 
-Si le texte est long, on peut placer un renvoi numéroté « [3] » dans le texte corrigé à l'endroit de
-chaque commentaire, sauf si un fichier Word ou un texte à recopier est demandé (les renvois
-deviendraient des modifications). Ne jamais livrer les commentaires sans le texte corrigé, ni l'inverse.
+Pour une correction complète, on peut placer un renvoi numéroté « [3] » dans le texte corrigé
+à l'endroit de chaque commentaire, sauf si un fichier Word ou un texte à recopier est demandé (les renvois
+deviendraient des modifications). Livrer le texte corrigé avec ses commentaires, sauf demande de
+relevé ciblé ou de texte seul.
 
 Le texte corrigé reste un texte utilisable. Quand une référence du projet n'a pas pu être vérifiée
 (pas d'accès à Légifrance), conserver la formule du rédacteur, la faire suivre de « [à vérifier] » et
@@ -537,8 +563,8 @@ sans vérification : « aucun motif d'illégalité relevé dans les éléments e
 Si l'agent peut exécuter Python, le contrôle automatique repère les formules sans portée normative
 probable et les incohérences de structure ; ses constats se reprennent dans l'analyse.
 
-Structure de réponse : Synthèse (une phrase de conclusion par partie, puis un tableau d'appréciation
-par question, avec le verdict d'opportunité), puis trois parties, **Nécessité**, **Niveau**,
+Pour une analyse d'ensemble, ouvrir par une synthèse (une phrase de conclusion par partie, puis un
+tableau d'appréciation par question, avec le verdict d'opportunité). Développer **Nécessité**, **Niveau**,
 **Portée**, chacune divisée par question avec des constats numérotés (article, constat, fondement,
 statut, gravité, recommandation), Recommandations, Points à vérifier, Références citées.
 
@@ -551,7 +577,7 @@ recopier en confiance et ce qu'il doit contrôler :
 ## Références citées
 | Référence | Origine | Statut |
 |---|---|---|
-| code de …, article L. … | ajoutée | vérifiée sur Légifrance : page de l'article lue (en vigueur depuis le …, navigateur) |
+| code de …, article L. … | ajoutée | vérifiée sur Légifrance : article lu (version en vigueur depuis le …, navigateur, lien vers la version lue) |
 | décret n° … du … | demande | intitulé inexact : Légifrance porte « … » (texte consolidé, recherche web) |
 | code de …, article R. … | demande | absent du code en vigueur (recherche sur Légifrance, navigateur) |
 | article R. … du code de … (article d'insertion) | ajoutée | laissée en blanc : à compléter |
@@ -566,8 +592,10 @@ recopie depuis un exemple.
   références de la demande reprises sans contrôle n'ont pas à y figurer, sauf en fonction B quand le
   projet relu en dépend (texte modifié, article cité) : les lister alors avec « non relue ». Les fiches
   du guide citées à l'appui d'une règle de rédaction ne sont pas des références à lister.
-- Statut : « vérifiée » seulement après lecture effective sur Légifrance, avec la version lue et le mode
-  d'accès ; « citée par la fiche … du guide » si elle vient des fichiers de la skill (le droit a pu
+- Statut : « vérifiée » après lecture effective de la source officielle. Donner le lien direct ou
+  l'identifiant officiel, la version lue et le mode d'accès. Employer « lue dans le dossier, version … »
+  pour une pièce reproduite dans la demande ;
+  « citée par la fiche … du guide » si elle vient des fichiers de la skill (le droit a pu
   évoluer depuis) ; sinon « non vérifiée » ou « laissée en blanc ». Un extrait vu dans une liste de
   résultats de recherche prouve qu'un article existe, pas ce qu'il dit : écrire alors « repérée
   (résultat de recherche) », et réserver « vérifiée » à la page lue. Une référence connue de mémoire
@@ -665,8 +693,8 @@ toujours par ces fiches de synthèse.
 | `references/analyse.md` | Analyse d'un texte, articulée en nécessité (nécessité, opportunité avec verdict), niveau (niveau de norme et compétence, conformité) et portée (caractère normatif, champ d'application, cohérence, qualité rédactionnelle) ; statuts des conclusions ; format de l'avis | Fonction C |
 | `references/amendements.md` | Amendements et sous-amendements : qualification, chapeau (formules Assemblée et Sénat, pastillage), texte proposé, recevabilité (articles 38, 40, 41, 45, 46), exposé sommaire, gage | Toute demande d'amendement |
 | `references/procedure-et-documents.md` | Parcours selon la nature du texte, repérage des consultations obligatoires, trames d'étude d'impact, de fiche d'impact, d'exposé des motifs et de rapport de présentation | Texte nouveau (fin de fonction A) ; demande de document d'accompagnement ou de procédure |
-| `references/cas-types.md` | Commandes récurrentes : tirer les conséquences d'une décision de justice (QPC, annulation « en tant que »), délégaliser (article 37, second alinéa), modifier une ordonnance, proroger ou sortir d'une expérimentation, conclure qu'aucun texte n'est nécessaire, commande politique sensible | Dès que la qualification révèle l'un de ces cas, avant de rédiger |
-| `references/legifrance.md` | Vérification du droit en vigueur sur Légifrance : API (serveur MCP), navigateur piloté par l'agent ou recherche web limitée au site | **Seulement si l'agent dispose de l'un de ces accès** : texte modificatif, visas, renvois, point précis à éclaircir |
+| `references/cas-types.md` | Décision de justice, sanction, délégalisation, modification d'une ordonnance, expérimentation, nécessité d'un texte, commande politique sensible | Dès que la qualification révèle l'un de ces cas, avant de rédiger |
+| `references/legifrance.md` | Versions applicables, consultation des sources officielles et statut des références | Texte modificatif, visas, renvois et références déterminantes à éclaircir |
 | `scripts/lint_legistique.py` | Contrôle automatique des fautes mécaniques et de structure ; liste des références citées (`--refs`) | Fonction B étape 1, fin de fonction A, section « Références citées » |
 | `scripts/redline_docx.py` | Fichier Word avec marques de révision (ou document propre) | Quand l'utilisateur demande un fichier Word |
 
@@ -705,7 +733,7 @@ Méthode, pour ne pas saturer le contexte :
 - **Références vérifiées ou signalées, jamais devinées.** Distinguer les références fournies par
   l'utilisateur de celles que l'on ajoute soi-même : article de code, « notamment son article … » dans
   un visa, numéro, date ou intitulé d'un texte, décision de justice. Toute référence ajoutée est soit
-  vérifiée sur Légifrance (`references/legifrance.md`), soit laissée en blanc (« l'article R. … du
+  vérifiée sur une source officielle (`references/legifrance.md`), soit laissée en blanc (« l'article R. … du
   code … ») ou suivie de « [à vérifier] ». Un numéro plausible mais faux est pire qu'un blanc : le
   rédacteur le recopiera sans se méfier. La règle vaut surtout pour les ajouts spontanés que personne
   n'a demandés (préciser un article dans un visa, citer un arrêt) : sans vérification, viser le code
@@ -718,6 +746,6 @@ Méthode, pour ne pas saturer le contexte :
   sur la rédaction : un projet réduit à des blancs et qualifié de « maquette » ne rend pas service.
 - Le guide distingue lois et règlements sur plusieurs formules ; quand la nature du texte est
   incertaine, donner la formule des deux régimes plutôt que d'en choisir une au hasard.
-- Un texte modificatif se rédige par rapport au texte **en vigueur** et consolidé ; si l'utilisateur ne
+- Un texte modificatif se rédige par rapport au texte **consolidé à la date pertinente** ; si l'utilisateur ne
   fournit pas le texte modifié, le lire sur Légifrance si l'agent y a accès, sinon le demander ou
   signaler que les désignations d'alinéas n'ont pas pu être vérifiées.

@@ -13,7 +13,7 @@ positif), 3.8.3 (abrogations), 3.6.1 (extension outre-mer) ; cours, leçons 1 et
   alinéa plutôt que trois retouches ponctuelles. Pas d'améliorations de pure forme sur un texte ancien qui fonctionne,
   pas de retouche de typographie ou de ponctuation (Légifrance gère seul le point final après abrogation
   du dernier élément d'une énumération).
-- **Texte en vigueur.** On modifie toujours la version consolidée à jour du texte, jamais un texte
+- **Texte en vigueur.** On modifie la version consolidée à la date retenue, jamais un texte
   modificatif antérieur (simple support). Si une modification antérieure n'est pas encore entrée en
   vigueur, préciser la version : « L'article X, dans sa rédaction issue de l'article Y de la loi n° …
   du …, est ainsi modifié : » ou « dans sa rédaction antérieure à l'article Y de la loi n° … ».
@@ -48,6 +48,25 @@ positif), 3.8.3 (abrogations), 3.6.1 (extension outre-mer) ; cours, leçons 1 et
   articles voisins que la commande ne vise pas (aligner une autre infraction, un autre régime) est en
   revanche un choix de fond : le proposer dans les points à arbitrer, avec la rédaction, sans
   l'intégrer d'office.
+
+### Contrôle de consolidation
+
+Sur les seuls passages touchés, appliquer les opérations à la version de départ avant de valider
+le projet. Il suffit de relire la phrase ou l'article obtenu. Pour une opération en plusieurs
+points, repérer toutes les cibles dans la version de départ avant de les modifier.
+
+1. Retrouver à l'identique les mots cités et vérifier leur emplacement. Si seule la formule de
+   modification est fournie, conserver la citation d'origine et signaler la vérification restante.
+   Une référence erronée à l'intérieur des mots cités peut être précisément celle qu'il faut
+   remplacer. Ne pas la corriger dans la citation.
+2. Relire le résultat consolidé. Une réécriture livre la règle applicable, sans commandes de
+   modification à l'intérieur des guillemets. Vérifier la syntaxe, les compétences, les délais et
+   les renvois dans ce résultat. Si un renvoi est cassé et comporte plusieurs cibles plausibles,
+   poser la question. Pour « le présent décret » et « susvisé » dans un ajout, se placer dans
+   le texte d'accueil.
+3. Contrôler les coordinations dans les passages voisins et les annexes disponibles. Le chapeau
+   « modifié conformément aux articles … » vise les seuls articles qui modifient le texte, hors
+   exécution, entrée en vigueur et transitoire autonome.
 
 ## 2. Vocabulaire des opérations
 

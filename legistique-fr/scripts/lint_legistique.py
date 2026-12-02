@@ -32,13 +32,15 @@ retenu. Il ne regarde pas :
 - les mots cités d'un texte existant (« les mots : « … » sont remplacés ») : ils reproduisent le texte en
   vigueur et ne se corrigent pas ;
 - le futur de la formule de publication (« qui sera publié au Journal officiel ») ;
-- « visé » et « notamment » dans les visas (lignes « Vu … »), où ils sont d'usage.
+- « visé » et « notamment » dans les visas, ainsi que les marqueurs d'identification et les
+  intitulés abrégés entre guillemets des actes de l'Union dans ces visas.
 Seule la bibliothèque standard de Python 3.8+ est utilisée.
 """
 import argparse
 import json
 import re
 import sys
+import unicodedata
 
 # (identifiant, motif, message, fiche, gravité par défaut, options)
 # Gravité : B bloquant, R recommandé, S style (voir references/grille-de-relecture.md).
@@ -122,7 +124,7 @@ RULES = [
     ("pour-cent", r"\b(?:p\. ?cent|pour cent)\b", "écrire « % »", "annexe typo", "S", {}),
     ("milliers-point", r"\b\d{1,3}\.\d{3}\b", "séparateur de milliers : espace insécable, pas de point", "annexe typo", "S", {}),
     ("parentheses", r"\((?!le reste sans changement\))(?!section )(?!n° )(?![^()]*https?:)[^()\n]{1,120}\)",
-     "parenthèse dans le dispositif : l'intégrer à la phrase ou la supprimer", "3.3.1", "R", {}),
+     "parenthèse : vérifier si elle appartient à un intitulé officiel ou peut être supprimée", "3.3.1", "R", {}),
     ("sigle", r"\b[A-Z][A-Z0-9]{1,}(?:-[A-Z0-9]+)*\b",
      "sigle : désigner l'organisme en toutes lettres (tolérés dans la notice)", "3.3.1", "R", {"sigle": True}),
     ("tiret-enumeration", r"^\s*(?:[-–—•*])\s+\S",
@@ -145,6 +147,12 @@ NOT_SIGLES = {
 # Dans l'exposé sommaire d'un amendement, prose explicative : pas de contrôle du temps ni du style.
 EXPOSE_IGNORE = {"doit", "futur", "renfort", "parentheses", "notamment", "et-notamment", "concerne", "passe-partout",
                  "sigle", "non-normatif", "renvoi-relatif"}
+EU_ACT_VISA = re.compile(r"^\s*Vu (?:le règlement|la directive|la décision)\b", re.I)
+EU_ACT_LABEL = re.compile(
+    r"\(\s*(?:UE|CE|CEE|CEEA|CECA|Euratom)(?:,\s*Euratom)?\s*\)"
+    r"|\(\s*«[^«»()]+»\s*\)"
+    r"|\b\d+/\d+/(?:UE|CE|CEE|CEEA|CECA|Euratom)\b"
+)
 # Mots en -ra / -ront qui ne sont pas des futurs.
 FUTUR_EXCLUS = {
     "front", "affront", "opéra", "caméra", "choléra", "extra", "ultra", "intra", "contra", "mantra", "cobra",
@@ -209,6 +217,7 @@ def lint(text):
         elif re.match(r"^(?:AMENDEMENT|SOUS-AMENDEMENT|PROJET DE LOI|PROPOSITION DE LOI|ARTICLE)\b", stripped):
             expose = False
         is_visa = bool(re.match(r"^[«\s]*Vu\b", stripped))
+        official_labels = [match.span() for match in EU_ACT_LABEL.finditer(line)] if EU_ACT_VISA.match(line) else []
         is_heading = bool(stripped) and stripped == stripped.upper() and len(stripped) > 3
         for rid, pattern, message, fiche, grav, opts in RULES:
             if expose and rid in EXPOSE_IGNORE:
@@ -223,6 +232,8 @@ def lint(text):
             for m in re.finditer(pattern, line, flags):
                 pos = offset + m.start()
                 if in_ranges(pos, ignore):
+                    continue
+                if rid in {"parentheses", "sigle"} and in_ranges(m.start(), official_labels):
                     continue
                 word = m.group(0)
                 g = grav
@@ -308,6 +319,16 @@ def visa_rang(line):
 def date_key(line):
     m = DATE.search(line)
     return (int(m.group(3)), MOIS.index(m.group(2)) + 1, int(m.group(1))) if m else None
+
+
+def code_visa_key(line):
+    """Ordonne les codes sur le nom, les accents départageant les mêmes lettres."""
+    name = line.strip().lower().replace("’", "'")
+    name = re.sub(r"^vu (?:le )?code (?:de la |de l'|du |des |de |d')?", "", name)
+    name = re.split(r"[,;]", name, maxsplit=1)[0].strip()
+    decomposed = unicodedata.normalize("NFD", name)
+    letters = "".join(char for char in decomposed if not unicodedata.combining(char))
+    return letters.replace("œ", "oe").replace("æ", "ae"), name
 
 
 def finding(lineno, regle, trouve, extrait, message, fiche, gravite):
@@ -455,9 +476,7 @@ def structure(text):
                                             "ordre des visas : dans une même catégorie, ordre chronologique",
                                             "3.1.5", "S"))
             if rang == p_rang == 5:
-                nom_code = lambda l: re.sub(r"^vu (?:le )?code (?:de la |de l'|du |des |de |d')?", "", l.strip().lower())
-                a, b = nom_code(p_line), nom_code(line)
-                if b < a:
+                if code_visa_key(line) < code_visa_key(p_line):
                     findings.append(finding(i + 1, "structure-ordre-visas", nom, line,
                                             "ordre des visas : les codes se citent par ordre alphabétique",
                                             "3.1.5", "S"))
