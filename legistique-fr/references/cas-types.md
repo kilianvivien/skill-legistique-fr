@@ -15,6 +15,10 @@ vont dans les points à arbitrer.
 
 - Lire le **dispositif** et les motifs qui en sont le soutien nécessaire : ils fixent ce qui doit
   changer, et rien d'autre.
+- Attribuer séparément les prétentions des parties, les conclusions du rapporteur public et ce que
+  décide la juridiction. Si le dossier ne reproduit que des conclusions, présenter les lectures
+  discutées comme telles. Pour chaque moyen décisif, dire ce que la décision tranche, laisse ouvert
+  ou ne permet pas de confirmer avec l'extrait disponible.
 - **Annulation « en tant que ne … pas »** : le texte demeure, seul son silence est illégal. On ajoute
   ce qui manque, au bon endroit, sans réécrire ce que le juge a validé. Pour calibrer la mesure,
   reprendre les **termes exacts** de la décision (conditions, cas visés) : une rédaction plus large
@@ -133,3 +137,21 @@ c'est un choix à signaler.
 - Emplacement : quand aucun emplacement n'est idéal (insertion dans une Constitution ou un code
   structuré), exposer brièvement les options et retenir la moins perturbante (pas de numérotation
   du type 72-2-1 au niveau constitutionnel, pas de renumérotation).
+- Pour une atteinte à des contrats en cours, justifier le motif d'intérêt général, délimiter le
+  pouvoir d'intervention et examiner des solutions moins contraignantes.
+
+## 7. Choisir le régime d'une sanction
+
+- **Sanction pénale.** La loi définit les crimes et délits et leurs peines. Dans le cadre fixé
+  par la loi, un décret en Conseil d'Etat définit les contraventions pénales et prévoit les peines
+  applicables (fiche 5.6).
+- **Sanction administrative.** Identifier l'obligation sanctionnée, son domaine de compétence et
+  les garanties en cause. Si l'obligation relève du législateur, la loi fixe les éléments
+  constitutifs du manquement et la sanction encourue. Le règlement peut prévoir une sanction
+  administrative en rapport par son objet et sa nature avec des obligations qu'il est compétent pour
+  fixer, sous réserve des matières et garanties réservées à la loi (fiche 5.6).
+- **Contravention de grande voirie.** Vérifier son régime spécial de protection du domaine public
+  et le plafond applicable avant de choisir le vecteur. Le seuil de compétence et le renvoi aux
+  montants du code pénal ne suffisent pas à en faire une contravention pénale. Un changement de
+  plafond pour les personnes morales appelle une vérification des textes qui fixent le maximum et
+  des régimes spéciaux couverts.

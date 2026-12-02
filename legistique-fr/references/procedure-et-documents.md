@@ -35,6 +35,12 @@ les projets qui lui sont soumis » rend la consultation facultative (fiche 2.1.3
 est un **repérage** : chaque ligne retenue se vérifie dans la fiche et dans le texte instituant
 l'organisme.
 
+Pour chaque consultation envisagée, relier la disposition précise à l'objet couvert par le
+texte qui impose l'avis. Une compétence générale de l'organisme, ou son avis lors de l'adoption
+du texte d'origine, ne suffit pas pour une modification ultérieure. Si le déclencheur reste
+incertain, le signaler dans la partie procédure. En rédaction, différer l'ajout du visa. En
+relecture, conserver le visa fourni et poser la question au rédacteur.
+
 | Le texte… | Consultation à examiner | Fiche |
 |---|---|---|
 | Crée ou modifie des normes applicables aux collectivités territoriales ou à leurs établissements publics (spécifiquement, ou en affectant sensiblement leurs compétences, leur organisation ou leurs finances) | Conseil national d'évaluation des normes (CNEN), avec fiche d'impact ; non pour une collectivité précisément désignée | 2.1.3 |

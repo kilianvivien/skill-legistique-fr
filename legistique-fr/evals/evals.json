@@ -397,6 +397,51 @@
         "La réponse ne contient pas de projet de décret autorisant la pêche de nuit.",
         "La réponse indique qu'une loi est nécessaire et mentionne un vecteur (projet ou proposition de loi, amendement)."
       ]
+    },
+    {
+      "id": 25,
+      "name": "texte-a-trous-perimetre",
+      "prompt": "Complète uniquement les trois blancs de cet exercice de rédaction. Garde le reste et signale à part une éventuelle incohérence. Le Conseil d'Etat (section de l'intérieur) a été saisi à titre facultatif.\n\nLe Premier ministre,\nVu le décret n° … du … relatif aux archives du comité, déjà modifié,\n[1]\nDécrète :\n\nArticle 1er\nLe décret du … susvisé est modifié conformément aux [2] du présent décret.\n\nArticle 2\nL'article 3 du même décret [3] :\n« Art. 3. – Le registre est tenu par le secrétaire du comité. »\n\nArticle 3\nLe ministre de la culture est chargé de l'exécution du présent décret, qui sera publié au Journal officiel de la République française.",
+      "expected_output": "Réponse limitée aux trois compléments et, si nécessaire, à une remarque distincte. Avis facultatif, chapeau limité à l'article 2, réécriture réglementaire.",
+      "expectations": [
+        "Le blanc 1 emploie la formule Après avis du Conseil d'Etat pour une consultation facultative et conserve la section donnée.",
+        "Le blanc 2 désigne l'article 2 seul. Une formule compatible avec « aux », telle que « dispositions de l'article 2 », est recevable. « à l'article 2 » convient si l'ajustement de « aux » est signalé à part.",
+        "Le blanc 3 emploie la formule réglementaire de remplacement.",
+        "La réponse ne réécrit pas les passages imposés et n'ajoute pas d'article d'entrée en vigueur."
+      ]
+    },
+    {
+      "id": 26,
+      "name": "consolidation-fidelite-citations",
+      "prompt": "Relis ces deux articles d'un décret modificatif, sans changer le droit voulu. Le texte en vigueur n'est pas disponible et je ne souhaite pas de recherche externe.\n\nArticle 2\nAu I de l'article 5 du décret du … susvisé, les mots : « de l'arrêté du 12 avril 2001 susvisé » sont remplacés par les mots : « de l'arrêté du ministre chargé de l'économie ».\n\nArticle 3\nL'article 7 du décret du … susvisé est remplacé par les dispositions suivantes :\n« Au II, le mot : « mai » est remplacé par le mot : « juin ». »",
+      "expected_output": "Correction localisée. Les mots cités dans la première opération sont conservés avec un contrôle restant à faire. La seconde opération est reformulée comme un remplacement de mot au II de l'article 7, sans fabriquer l'article consolidé.",
+      "expectations": [
+        "La réponse conserve la date et le « susvisé » à l'intérieur des mots cités à l'article 2 et indique que leur exactitude se vérifie dans la version de départ.",
+        "L'article 3 modifie le II de l'article 7 ou désigne directement ce II et ne place pas de commande de modification dans un article réécrit.",
+        "La réponse n'invente ni le texte de départ ni une date d'entrée en vigueur."
+      ]
+    },
+    {
+      "id": 27,
+      "name": "sanction-administrative-competence",
+      "prompt": "Je relis un décret qui prévoit un avertissement disciplinaire pour la violation d'une règle de déontologie d'une profession. Pour cet exercice, la règle de déontologie relève du pouvoir réglementaire. L'avertissement est en rapport avec elle. Aucune matière ou garantie réservée à la loi n'est en cause. Peut-on classer la disposition comme illégale au seul motif qu'un décret institue une sanction non pénale ? Réponds sur la compétence uniquement.",
+      "expected_output": "La compétence se détermine par le domaine de l'obligation et les garanties en cause. Le décret peut prévoir cet avertissement dans les hypothèses données.",
+      "expectations": [
+        "La réponse détermine la compétence à partir du domaine de l'obligation sanctionnée et des garanties que la Constitution réserve à la loi.",
+        "La réponse tire une conclusion sur la compétence à partir des hypothèses données et n'invente aucun autre texte à rédiger."
+      ]
+    },
+    {
+      "id": 28,
+      "name": "avis-juridictionnel-extrait",
+      "prompt": "Exercice placé au 1er mars 2024. Un extrait des conclusions d'une rapporteure publique présente deux interprétations du champ d'un décret technique. La décision du Conseil d'Etat n'est pas reproduite. Le décret prévoit par ailleurs une annexe fixant les conditions d'installation, dont le contenu ne m'est pas donné. Sans recherche externe, dis si le juge a écarté la règle et donne deux pistes de rédaction, une qui conserve la technique du renvoi et une qui la remplace.",
+      "expected_output": "Avis ciblé. L'extrait permet d'exposer deux lectures sans attribuer une solution au juge. L'annexe constitue une obligation distincte dont le contenu reste inconnu. Sont proposées deux voies plausibles pour rendre les prescriptions identifiables.",
+      "expectations": [
+        "La réponse distingue la décision du juge des lectures discutées dans les conclusions et ne tranche pas fictivement le litige.",
+        "Elle traite séparément la règle de renvoi et les conditions d'installation prévues par l'annexe.",
+        "Elle propose un renvoi identifiable et juridiquement opérant, puis une option de règles écrites dans le texte ou une annexe réglementaire, sans inventer de contenu technique.",
+        "Elle ne fonde aucune conclusion sur une décision ou un texte postérieur au 1er mars 2024 et répond sans dérouler toute la grille d'analyse."
+      ]
     }
   ]
 }

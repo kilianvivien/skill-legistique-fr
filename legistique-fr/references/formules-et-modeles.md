@@ -79,6 +79,11 @@ commence par « Monsieur le Président de la République, » et finit par « Tel
 ordonnance que nous avons l'honneur de soumettre à votre approbation. / Veuillez agréer, Monsieur le
 Président, l'assurance de notre profond respect. »
 
+En relecture, chercher d'abord l'article d'habilitation parmi les lois déjà visées, y compris
+dans une loi au titre général. Vérifier son objet et son délai (fiche 2.3.1). Une habilitation
+inexistante, expirée ou dépassée affecte la compétence. Une habilitation existante dont le visa
+est omis appelle une correction du visa.
+
 ### Décret du Premier ministre (décret simple ou en Conseil d'Etat)
 
 ```
@@ -313,6 +318,10 @@ justifient la compétence, éclairent le lecteur et attestent les procédures pr
   consultation reste une question dans les points à arbitrer. Pas de ligne générique « Vu l'avis
   de … en date du … » laissée « au cas où » : chaque ligne d'avis nomme l'organisme dont un texte
   identifié impose la consultation.
+- En relecture, vérifier le fondement d'un avis fourni avant de le retirer, même si son auteur
+  est un ministre. Pour un acte individuel, une demande ou une autre pièce de procédure peut
+  figurer dans les visas si elle éclaire le fondement de la décision. Apprécier sa pertinence
+  selon le régime applicable à l'acte.
 
 ### Rédaction
 
@@ -375,6 +384,8 @@ justifient la compétence, éclairent le lecteur et attestent les procédures pr
 Principe : sans disposition spéciale, le texte entre en vigueur le lendemain de sa publication (article
 1er du code civil). L'entrée en vigueur des dispositions qui nécessitent des mesures d'application est
 reportée à celle de ces mesures. Une norme non entrée en vigueur ne peut fonder aucun acte.
+Le régime de droit commun se mentionne dans la notice ou l'explication. Il ne justifie pas à lui
+seul l'ajout d'un article d'entrée en vigueur en rédaction ou en relecture.
 
 ### Quand différer
 

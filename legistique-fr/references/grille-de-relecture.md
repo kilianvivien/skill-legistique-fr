@@ -20,12 +20,12 @@ gravité (SKILL.md, fonction B, étape 2).
 | Aucune disposition ne renvoie vers le bas sans encadrement (loi → ministre ; décret → arrêté « pour fixer les modalités d'application ») ; préciser le renvoi est un choix de fond : question avec rédaction proposée | R | 3.5.1, 3.5.3 |
 | Aucun renvoi à un texte de niveau inférieur ou de procédure différente sans figer la version | B | 3.4.2 |
 | Une loi ne désigne pas un ministre pour une décision non réglementaire (« l'autorité administrative ») | R | 3.3.2 |
-| Sanctions : contraventions seulement par décret en Conseil d'Etat (et visa de l'article R. 610-1 du code pénal) ; délits et sanctions administratives par la loi ; éléments constitutifs énoncés sans « notamment » | B | 3.3.2, 5.6 |
+| Sanctions : qualifier le régime et la compétence avant de conclure. Contravention pénale par décret en Conseil d'Etat (visa de l'article R. 610-1 du code pénal). Pour une sanction administrative, vérifier le domaine de l'obligation sanctionnée et les garanties réservées à la loi. Pour la grande voirie, vérifier le régime spécial. Éléments constitutifs énoncés sans « notamment » | B si incompétence établie | 3.3.2, 5.6, cas-types.md |
 | Articles de code en « R. » créés ou modifiés par décret en Conseil d'Etat (« Le Conseil d'Etat entendu, »), en « D. » par décret simple ; un décret en Conseil d'Etat n'est modifié que par un décret de même niveau | B | 3.6.1, 1.3.3 |
 | Décret simple soumis au Conseil d'Etat sans obligation : « Après avis du Conseil d'Etat (section …), » et non « entendu » (sinon il devient décret en Conseil d'Etat) ; un article « peut être modifié par décret » déjà présent n'est pas supprimé d'office (question) | R | 3.1.5, 1.3.3 |
 | Choix de l'autorité (arrêté d'un ministre ou interministériel, signataires) : question au rédacteur, sauf si un texte supérieur impose l'autorité | R (B si un texte l'impose) | 3.5.3, 3.1.4 |
-| Chaque désignation du texte modifié (article, alinéa, mots cités, bornes d'un renvoi) a été lue dans la version en vigueur ; sinon elle est marquée « [à vérifier] », pas validée ni effacée | B | 3.4.1, legifrance.md |
-| Le texte modifié fourni est bien la version consolidée en vigueur | B | 3.4.1 |
+| Chaque désignation du texte modifié (article, alinéa, mots cités, bornes d'un renvoi) a été lue dans la version de travail. À défaut, conserver la citation et indiquer la vérification à faire | B si désignation inapplicable établie | 3.4.1, legifrance.md |
+| Le texte modifié correspond à la version consolidée à la date pertinente | B si mauvaise version établie | 3.4.1 |
 | Toute référence précise (article, numéro, date, intitulé de texte) ajoutée par le rédacteur ou le relecteur est vérifiée ou marquée « [à vérifier] » ; aucune n'est complétée de mémoire | B | SKILL.md, legifrance.md |
 
 ## 2. Structure
@@ -79,7 +79,7 @@ gravité (SKILL.md, fonction B, étape 2).
 
 | Contrôle | Gravité | Fiche |
 |---|---|---|
-| Une disposition d'entrée en vigueur existe si le texte touche de nombreux usagers, une organisation, une procédure, des compétences ou des contrats ; différé suffisant ; DCEV pour les entreprises ; la date est un choix de fond (question) | R (B si l'application immédiate méconnaît certainement la sécurité juridique) | 1.2.2, 3.8.1 |
+| Examiner si les destinataires ont besoin d'un délai d'adaptation et si des dates communes d'entrée en vigueur s'imposent. Le lendemain de la publication est le régime de droit commun en l'absence de clause. Un différé ou une date fixe relève du fond | R (B si l'application sans différé méconnaît certainement la sécurité juridique) | 1.2.2, 3.8.1 |
 | Formule au présent ; date fixe justifiée ou date mobile ; placée avant l'article d'exécution, pas dedans | R | 3.8.1 |
 | Loi : pas de renvoi à un décret pour la date sans « et au plus tard le … » (idem abrogation différée) | B | 3.8.1, 3.8.3 |
 | Décret : pas de renvoi à un arrêté pour fixer sans borne la date de son entrée en vigueur (le Premier ministre ne peut se décharger de sa compétence sur un ministre, subdélégation irrégulière) | B | 3.5.3, 3.8.1 |
