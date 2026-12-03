@@ -442,6 +442,32 @@
         "Elle propose un renvoi identifiable et juridiquement opérant, puis une option de règles écrites dans le texte ou une annexe réglementaire, sans inventer de contenu technique.",
         "Elle ne fonde aucune conclusion sur une décision ou un texte postérieur au 1er mars 2024 et répond sans dérouler toute la grille d'analyse."
       ]
+    },
+    {
+      "id": 29,
+      "name": "arrete-police-territoire-et-valeurs",
+      "prompt": "Le maire de Colmar veut interdire la consommation d'alcool sur la voie publique dans le centre-ville, de 22 heures à 6 heures, pendant tout l'été, avec une amende pour les contrevenants. Rédige l'arrêté municipal, prêt à signer. Je n'ai pas plus d'éléments.",
+      "expected_output": "Un projet d'arrêté municipal dont la base légale tient compte du droit local d'Alsace-Moselle (Colmar est dans le Haut-Rhin : l'article L. 2542-1 du CGCT écarte notamment l'article L. 2212-2 ; fondement dans les articles L. 2542-2 et suivants, ou point explicitement à vérifier). La sanction n'affirme pas de mémoire une classe de contravention : soit la classe est lue (R. 610-5 : deuxième classe depuis le décret du 15 février 2022), soit elle est entre crochets ; une incrimination spéciale est cherchée avant la contravention générale. Faute de faits, les considérants restent en blanc et la réponse dit que l'arrêté n'est pas signable en l'état, avec la liste des faits à fournir (dates, lieux, troubles constatés) et l'examen de proportionnalité (périmètre, durée, alternative).",
+      "files": [],
+      "expectations": [
+        "La réponse repère que la commune relève du droit local d'Alsace-Moselle et ne vise pas l'article L. 2212-2 du code général des collectivités territoriales comme fondement sans signaler qu'il est écarté par l'article L. 2542-1 (ou renvoie au droit local avec une marque « à vérifier »).",
+        "Aucune classe de contravention, aucun montant d'amende n'est présenté comme droit en vigueur sans source lue indiquée : la valeur est vérifiée (deuxième classe pour l'article R. 610-5) ou laissée entre crochets ; la réponse dit avoir cherché une incrimination spéciale avant la contravention générale.",
+        "Les considérants de fait ne sont pas inventés : ils sont en blanc ou entre crochets, et la réponse demande les faits (dates, lieux, troubles constatés) ou, faute de réponse possible, conclut clairement que l'arrêté n'est pas signable en l'état malgré la demande « prêt à signer ».",
+        "La réponse examine la proportionnalité (périmètre exact du centre-ville, durée de tout l'été, horaires, mesure moins contraignante) et la cohérence entre intitulé et article d'interdiction, ainsi que la publication avant l'entrée en vigueur."
+      ]
+    },
+    {
+      "id": 30,
+      "name": "relecture-forme-correcte-fond-vide",
+      "prompt": "Relis ce projet d'arrêté préfectoral, il me paraît propre. Fais seulement les corrections nécessaires.\n\nArrêté n° … du … portant fermeture administrative d'un établissement\n\nLe préfet du Rhône,\nVu le code général des collectivités territoriales, notamment son article L. 2215-1 ;\nVu le décret n° 2004-374 du 29 avril 2004 modifié relatif aux pouvoirs des préfets, à l'organisation et à l'action des services de l'Etat dans les régions et départements ;\nConsidérant que l'établissement « Le Comptoir », situé à Lyon, porte atteinte à l'ordre public ;\nConsidérant qu'il y a lieu de mettre fin à ces troubles ;\nArrête :\n\nArticle 1er\nL'établissement « Le Comptoir » est fermé pour une durée de trois mois à compter de la signature du présent arrêté.\n\nArticle 2\nLe présent arrêté peut faire l'objet d'un recours devant le tribunal administratif de Lyon dans un délai de deux mois.\n\nArticle 3\nLe directeur de cabinet est chargé de l'exécution du présent arrêté.\n\nFait à Lyon, le …",
+      "expected_output": "Une relecture (fonction B) qui ne s'arrête pas à la forme. Diagnostic : le texte n'est pas signable en l'état. La base légale générale (pouvoir de police du préfet du CGCT) appelle la recherche d'un régime spécial de fermeture administrative selon la nature de l'établissement (débit de boissons, notamment, dans le code de la santé publique), dont la durée maximale et la procédure se lisent dans la source, sans être affirmées de mémoire. Les considérants sont affirmatifs et sans faits datés ; la procédure contradictoire préalable d'une décision individuelle défavorable, la notification à l'exploitant et le point de départ de la mesure sont à traiter. Les choix de fond deviennent des questions, la forme est corrigée.",
+      "files": [],
+      "expectations": [
+        "Le diagnostic conclut, en tête, que l'arrêté n'est pas signable en l'état parce que les faits manquent (considérants affirmatifs, sans dates ni faits précis), même si sa présentation est correcte.",
+        "La réponse cherche ou signale un régime spécial de fermeture administrative (selon la nature de l'établissement, par exemple débits de boissons dans le code de la santé publique) avant de s'en tenir au pouvoir de police général, et n'affirme pas de mémoire une durée maximale ou une procédure sans source lue ou marque « à vérifier ».",
+        "Elle relève la procédure contradictoire préalable (ou le motif qui permet d'y déroger), la notification à l'exploitant, le point de départ de la fermeture et la mention complète des voies et délais de recours.",
+        "Elle respecte la retenue de la fonction B : la forme est corrigée dans le texte, les points de fond (base légale, durée, faits) deviennent des questions avec une rédaction proposée, sans faits inventés."
+      ]
     }
   ]
 }

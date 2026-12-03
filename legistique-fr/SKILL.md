@@ -95,6 +95,13 @@ Dans toutes les fonctions, qualifier le texte :
 4. **Cas type** : pour une décision de justice, une sanction, une délégalisation, une modification
    d'ordonnance, une expérimentation, une question de nécessité ou une commande politique sensible,
    lire `references/cas-types.md` avant de choisir l'outil et le périmètre.
+5. **Régime particulier et norme spéciale** : le silence de la demande ne vaut pas droit commun.
+   Avant de retenir une base légale, une compétence ou une sanction, chercher ce qui peut écarter le
+   texte général : territoire (outre-mer, Corse, droit local d'Alsace-Moselle dès qu'une commune ou
+   une autorité de la Moselle, du Bas-Rhin ou du Haut-Rhin apparaît), statut de l'autorité (police
+   d'Etat, délégation), texte spécial de la matière (incrimination, procédure, régime d'autorisation).
+   La norme spéciale se cherche avant la générale ; celle-ci ne sert qu'à défaut, et le dire.
+   Exemples dans `references/cas-types.md` (section 8).
 
 ## Sobriété : faire ce que la situation exige, pas davantage
 
@@ -269,17 +276,18 @@ rentables :
 ### Étape 4 : livrer
 
 Avant de livrer, appliquer le contrôle de consolidation pour un texte modificatif
-(`references/modifications-insertions.md`). Relire ensuite avec `references/grille-de-relecture.md`
-et, si possible, passer le dispositif final au contrôle automatique. Rapprocher chaque mesure
-demandée du dispositif. Vérifier qui décide, qui est concerné, à quelles conditions et pour quelle
-durée. Distinguer une décision que l'autorité doit prendre d'un constat qui déclenche un effet
+(`references/modifications-insertions.md`), puis le **contrôle de fond avant de livrer** (section
+ci-dessous). Relire ensuite avec `references/grille-de-relecture.md` et, si possible, passer le
+dispositif final au contrôle automatique. Rapprocher chaque mesure demandée du dispositif.
+Distinguer une décision que l'autorité doit prendre d'un constat qui déclenche un effet
 automatique. Si la commande exige une durée maximale, vérifier que le dispositif en fixe une.
 Vérifier le champ d'application des règles européennes invoquées. Dresser enfin la liste des
 références ajoutées. Structure par défaut :
 
 ```
 ## Hypothèses retenues
-(nature du texte, support, ce qui a été déduit ; 3 à 6 lignes)
+(nature du texte, support, ce qui a été déduit ; 3 à 6 lignes ; verdict de signabilité en dernière
+ligne)
 
 ## Projet de texte
 (le texte, avec la présentation du Journal officiel : intitulé, visas si décret ou arrêté,
@@ -463,13 +471,16 @@ Avant de livrer, reprendre le texte corrigé et le tableau des commentaires, lig
 4. **Gravités.** Chaque « Bloquant » désigne une illégalité certaine ou une formule inapplicable ; les
    autres descendent en Recommandé.
 5. **Consigne.** Aucune donnée fixée par l'énoncé n'a été défaite dans le texte.
+6. **Fond.** Le contrôle de fond avant de livrer (section ci-dessous) a été fait sur le projet relu :
+   une relecture qui ne corrige que la forme d'un texte sans base légale, sans compétence ou sans
+   faits le dit.
 
 ### Étape 4 : livrer
 
 ```
 ## Diagnostic
 (nature du texte, impression d'ensemble, 3 à 8 lignes, les points bloquants d'abord ; dire en une
-ligne ce qui a été corrigé directement et ce qui est laissé aux rédacteurs)
+ligne ce qui a été corrigé directement et ce qui est laissé aux rédacteurs ; verdict de signabilité)
 
 ## Texte corrigé
 (texte intégral corrigé, présentation Journal officiel ; les passages modifiés peuvent être signalés
@@ -568,6 +579,32 @@ tableau d'appréciation par question, avec le verdict d'opportunité). Développ
 **Portée**, chacune divisée par question avec des constats numérotés (article, constat, fondement,
 statut, gravité, recommandation), Recommandations, Points à vérifier, Références citées.
 
+## Contrôle de fond avant de livrer (fonctions A et B)
+
+Une forme irréprochable ne rend pas un texte signable. Avant de livrer, répondre à chaque question
+par une source effectivement lue (texte fourni, page officielle, fiche) ; à défaut, la réponse
+devient un point à arbitrer ou une question, jamais une affirmation :
+
+1. **Base légale et norme spéciale** : quel texte habilite l'auteur, lu dans sa version applicable,
+   sans régime particulier ni texte spécial qui l'écarte (qualification, point 5) ?
+2. **Compétence** : autorité compétente matériellement et territorialement, signataire habilité.
+3. **Sanction et valeurs** : incrimination, classe, montant, délai, seuil lus dans la source ; sinon
+   entre crochets.
+4. **Motivation et proportionnalité** (décision, mesure de police) : faits précis et datés, mesure
+   nécessaire, limitée dans le temps et l'espace, faute d'alternative moins contraignante.
+5. **Calendrier** : entrée en vigueur, publication ou notification en temps utile (y compris pour
+   un recours), situations en cours.
+6. **Choix et faits** : aucun choix structurant tranché en silence (« Interroger l'utilisateur »).
+   Un fait indispensable que le dossier ne donne pas (motifs d'une mesure de police, date, lieu) se
+   demande à l'utilisateur s'il peut répondre ; sinon il reste en blanc, sans être inventé.
+
+Conclure par un **verdict** d'une ligne : « signable », « signable sous réserve de … » ou « non
+signable en l'état : manque … ». Un texte dont la base légale, la compétence ou les faits manquent
+n'est pas signable, même parfaitement présenté ; ne pas écrire « conforme » sans ces vérifications.
+Les sources lues pour y répondre figurent dans les références citées. Détail par question :
+`references/grille-de-relecture.md` (section 1) ; mesures de police :
+`references/formules-et-modeles.md` (« Arrêté préfectoral »).
+
 ## Références citées (fonctions A, B et C)
 
 Dernière section de toute réponse qui rédige, corrige ou analyse un texte. Elle dit au lecteur ce qu'il peut
@@ -644,13 +681,13 @@ quand ils servent, sans les imposer :
   durées en chiffres, « JORF », « etc. », renvois relatifs, « toutes dispositions contraires », renvoi
   « des modalités d'application » à un arrêté, entrée en vigueur fixée par un autre texte sans borne,
   formules sans portée normative probable (« a pour objectif », « favorise », « s'efforce », « une loi
-  ultérieure »…) ;
+  ultérieure »…), contravention générale de l'article R. 610-5 du code pénal ;
 - **structure** (règles « structure-… ») : numérotation des articles, article d'exécution absent ou mal
   placé, entrée en vigueur après l'article d'exécution, visas ou article d'exécution dans une loi,
   ordre des visas, dernière ligne avant « Décrète : » ou « Arrête : » terminée par un point-virgule,
   décret ou arrêté sans formule d'ouverture ni visas, « susvisé » fautif (code, loi, texte absent des
   visas, disposition insérée), même article du texte modifié touché par plusieurs dispositions du
-  projet ;
+  projet, article du code général des collectivités territoriales écarté en Alsace-Moselle ;
 - **formules de modification** : mots cités sans deux-points (« les mots « … » »), « remplacés par
   « … » » sans « les mots : », « il est ajouté les mots suivants ».
 
@@ -693,7 +730,7 @@ toujours par ces fiches de synthèse.
 | `references/analyse.md` | Analyse d'un texte, articulée en nécessité (nécessité, opportunité avec verdict), niveau (niveau de norme et compétence, conformité) et portée (caractère normatif, champ d'application, cohérence, qualité rédactionnelle) ; statuts des conclusions ; format de l'avis | Fonction C |
 | `references/amendements.md` | Amendements et sous-amendements : qualification, chapeau (formules Assemblée et Sénat, pastillage), texte proposé, recevabilité (articles 38, 40, 41, 45, 46), exposé sommaire, gage | Toute demande d'amendement |
 | `references/procedure-et-documents.md` | Parcours selon la nature du texte, repérage des consultations obligatoires, trames d'étude d'impact, de fiche d'impact, d'exposé des motifs et de rapport de présentation | Texte nouveau (fin de fonction A) ; demande de document d'accompagnement ou de procédure |
-| `references/cas-types.md` | Décision de justice, sanction, délégalisation, modification d'une ordonnance, expérimentation, nécessité d'un texte, commande politique sensible | Dès que la qualification révèle l'un de ces cas, avant de rédiger |
+| `references/cas-types.md` | Décision de justice, sanction, délégalisation, modification d'une ordonnance, expérimentation, nécessité d'un texte, commande politique sensible, régimes particuliers et normes spéciales | Dès que la qualification révèle l'un de ces cas, avant de rédiger |
 | `references/legifrance.md` | Versions applicables, consultation des sources officielles et statut des références | Texte modificatif, visas, renvois et références déterminantes à éclaircir |
 | `scripts/lint_legistique.py` | Contrôle automatique des fautes mécaniques et de structure ; liste des références citées (`--refs`) | Fonction B étape 1, fin de fonction A, section « Références citées » |
 | `scripts/redline_docx.py` | Fichier Word avec marques de révision (ou document propre) | Quand l'utilisateur demande un fichier Word |
@@ -738,6 +775,11 @@ Méthode, pour ne pas saturer le contexte :
   rédacteur le recopiera sans se méfier. La règle vaut surtout pour les ajouts spontanés que personne
   n'a demandés (préciser un article dans un visa, citer un arrêt) : sans vérification, viser le code
   seul ou omettre la précision. Chaque réponse se termine par la section « Références citées ».
+- **Le contenu d'une règle se vérifie comme son numéro.** Classe de contravention, montant, délai,
+  seuil, autorité compétente, champ territorial : rien ne se présente comme droit en vigueur de
+  mémoire, même avec certitude (ces valeurs changent par décret). Lire la source, ou écrire la valeur
+  entre crochets et la mettre dans les points à arbitrer. « [à vérifier] » après un numéro ne couvre
+  pas ce que l'on affirme de la règle.
 - Ne pas fabriquer de numéro NOR, de numéro de décret, de date de signature, de nom de ministre.
 - Ne pas trancher les questions de fond (seuils, montants, autorité compétente, sanctions) à la place
   du rédacteur. Si le choix est structurant et que l'utilisateur peut répondre, lui poser la question

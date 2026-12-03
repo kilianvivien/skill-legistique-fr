@@ -44,7 +44,10 @@ Par ordre d'utilité :
    figurent pas dans la rédaction en vigueur.
 4. **Mentions d'application outre-mer** : rédaction actuelle du « compteur » du code (fiche 3.6.1 du
    guide) avant de le mettre à jour.
-5. **Point précis à éclaircir** : existence d'un texte, date d'entrée en vigueur, intitulé d'une loi
+5. **Champ d'application et valeurs** : l'article qui délimite le champ (territoire, exceptions :
+   « à l'exception de … ») avant de viser un texte général ; toute classe, montant, délai ou seuil
+   que la réponse présente comme droit en vigueur.
+6. **Point précis à éclaircir** : existence d'un texte, date d'entrée en vigueur, intitulé d'une loi
    récente citée par l'utilisateur.
 
 Ne pas s'en servir pour trancher un choix de fond, ni pour une recherche de jurisprudence que la

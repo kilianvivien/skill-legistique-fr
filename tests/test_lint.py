@@ -152,6 +152,37 @@ class Detections(unittest.TestCase):
             "La présente loi entre en vigueur à une date fixée par décret, et au plus tard le 1er janvier 2028."))
 
 
+class RegimesSpeciaux(unittest.TestCase):
+    """Contravention générale et articles du CGCT écartés en Alsace-Moselle (article L. 2542-1)."""
+
+    ARRETE = ("Arrêté n° … du … portant interdiction de manifestation\n\nLe {auteur},\n"
+              "Vu le code général des collectivités territoriales, notamment ses articles {articles} ;\n"
+              "Vu le code pénal, notamment son article R. 610-5,\nArrête :\n\nArticle 1er\n\n"
+              "Toute manifestation est interdite le 12 janvier 2027.\n\nArticle 2\n\n"
+              "Le directeur de cabinet est chargé de l'exécution du présent arrêté.")
+
+    def test_contravention_generale(self):
+        self.assertIn("contravention-generale", regles("Est puni de l'amende prévue par l'article R. 610-5 du "
+                                                         "code pénal le fait de…", structure=False))
+        self.assertNotIn("contravention-generale", regles("Vu le code pénal, notamment son article R. 610-1 ;",
+                                                            structure=False))
+
+    def test_cgct_ecarte_en_alsace_moselle(self):
+        for auteur in ["maire de Strasbourg", "préfet de la Moselle", "préfet du Haut-Rhin"]:
+            with self.subTest(auteur=auteur):
+                text = self.ARRETE.format(auteur=auteur, articles="L. 2212-2 et L2215-1")
+                self.assertEqual(regles(text).count("structure-alsace-moselle"), 2)
+
+    def test_hors_alsace_moselle_ou_article_non_ecarte(self):
+        for auteur, articles in [("préfet de Meurthe-et-Moselle", "L. 2212-2 et L. 2215-1"),
+                                 ("maire de Nancy", "L. 2212-2"),
+                                 ("maire de Metz", "L. 2542-2 et L. 2212-5"),
+                                 ("maire de Colmar", "L. 2212-2-1 et L. 2215-10")]:
+            with self.subTest(auteur=auteur):
+                text = self.ARRETE.format(auteur=auteur, articles=articles)
+                self.assertNotIn("structure-alsace-moselle", regles(text))
+
+
 class Structure(unittest.TestCase):
 
     DECRET = ("Le Premier ministre,\n{visas}\nDécrète :\n\n{articles}")
