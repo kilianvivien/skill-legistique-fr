@@ -27,6 +27,9 @@ gravité (SKILL.md, fonction B, étape 2).
 | Chaque désignation du texte modifié (article, alinéa, mots cités, bornes d'un renvoi) a été lue dans la version de travail. À défaut, conserver la citation et indiquer la vérification à faire | B si désignation inapplicable établie | 3.4.1, legifrance.md |
 | Le texte modifié correspond à la version consolidée à la date pertinente | B si mauvaise version établie | 3.4.1 |
 | Toute référence précise (article, numéro, date, intitulé de texte) ajoutée par le rédacteur ou le relecteur est vérifiée ou marquée « [à vérifier] » ; aucune n'est complétée de mémoire | B | SKILL.md, legifrance.md |
+| Le contenu affirmé d'une règle (classe, montant, délai, seuil, autorité, champ) a été lu dans la version applicable, sinon il est entre crochets | B si la valeur est fausse | SKILL.md, legifrance.md |
+| Régime du territoire et de l'autorité contrôlé (outre-mer, Corse, Alsace-Moselle, police d'Etat) ; texte spécial cherché avant le texte général (base légale, incrimination, procédure) | B si le texte visé est inapplicable | 1.2.3, 3.6.1, 3.7.1, cas-types.md |
+| Mesure de police ou décision individuelle : faits datés et précis, proportionnalité (nécessité, périmètre, durée, alternative), intitulé et dispositif cohérents, notification et publication en temps utile. Sans faits, verdict « non signable en l'état » | B si les faits manquent | formules-et-modeles.md |
 
 ## 2. Structure
 

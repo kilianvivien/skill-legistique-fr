@@ -155,3 +155,45 @@ c'est un choix à signaler.
   montants du code pénal ne suffisent pas à en faire une contravention pénale. Un changement de
   plafond pour les personnes morales appelle une vérification des textes qui fixent le maximum et
   des régimes spéciaux couverts.
+- **Norme spéciale d'abord.** Avant de viser une incrimination générale, chercher celle que le
+  texte de la matière prévoit : la contravention générale de violation des arrêtés de police
+  (article R. 610-5 du code pénal) ne sert qu'à défaut de texte spécial. La classe se lit dans la
+  version en vigueur, jamais de mémoire (voir section 8). La réponse dit la recherche faite : quelle
+  incrimination spéciale a été cherchée, où, et avec quel résultat ; sans recherche possible, le
+  recours à la contravention générale est une hypothèse à vérifier, et le dire.
+
+## 8. Régimes particuliers et normes spéciales
+
+Une demande muette sur le territoire ou le régime ne permet pas de présumer le droit commun.
+Méthode, avant les visas et la base légale :
+
+1. Situer l'acte : quelle autorité, sur quel territoire, avec quel statut (police municipale ou
+   police d'Etat, délégation, outre-mer, Corse, Alsace-Moselle).
+2. Chercher le texte spécial de la matière (code sectoriel, incrimination propre, procédure
+   propre) avant le texte général ; lire l'article qui délimite le champ d'application (« sont
+   applicables … à l'exception de … »).
+3. Retenir le texte général seulement si cette recherche est faite, et le dire ; sinon, poser
+   l'hypothèse dans les points à arbitrer avec la recherche qui reste à faire.
+
+Exemples (vérifiés le 3 décembre 2026, à relire à la date du texte) :
+
+- **Police municipale en Alsace-Moselle.** L'article L. 2542-1 du code général des collectivités
+  territoriales (version en vigueur depuis le 7 mars 2007) rend le titre Ier du livre II de la
+  deuxième partie applicable aux communes de la Moselle, du Bas-Rhin et du Haut-Rhin, à l'exception
+  notamment des articles L. 2212-1 à L. 2212-4, L. 2214-3, L. 2214-4, L. 2215-1 et L. 2215-4. Un
+  arrêté du maire s'y fonde sur les articles L. 2542-2 et suivants (police locale), non sur
+  l'article L. 2212-2 ; dans une commune à police d'Etat, l'article L. 2542-10 fixe les pouvoirs
+  que le maire conserve. Le fondement des pouvoirs du préfet qui remplacent ceux des articles
+  L. 2214-4 et L. 2215-1 se recherche au cas par cas [à vérifier] ; une matière régie par un code
+  spécial (manifestations : article L. 211-4 du code de la sécurité intérieure) garde son propre
+  fondement. Liste complète de l'article L. 2542-1 et matières du droit local : fiche 3.7.1.
+- **Manifestation interdite.** La participation à une manifestation interdite sur le fondement de
+  l'article L. 211-4 du code de la sécurité intérieure est une contravention de la quatrième classe
+  prévue par l'article R. 644-4 du code pénal (CE, 22 juillet 2020, n° 429034, qui rappelle aussi
+  que l'interdiction est notifiée aux organisateurs avec ses motifs, sa date, ses horaires et son
+  périmètre) ; l'organisation relève du délit de l'article 431-9 du code pénal (repéré, peines à
+  lire). L'article R. 610-5 ne s'applique pas à ces faits.
+- **Classe d'une contravention.** La contravention de l'article R. 610-5 du code pénal est passée de
+  la première à la deuxième classe (décret n° 2022-185 du 15 février 2022, selon la réponse
+  ministérielle publiée au Journal officiel du Sénat, question n° 00072 de 2022) : une classe
+  retenue de mémoire est l'erreur type.

@@ -57,6 +57,10 @@ supérieures ? Quelle est sa **portée** : est-il **normatif**, son champ est-il
 **cohérent** avec le droit existant et **bien rédigé** ? Chaque conclusion dit si elle est établie, vérifiée, un risque ou à vérifier ;
 l'opportunité reçoit un verdict motivé sur chaque plan.
 
+Vous donnez **une commande** (des mesures à mettre en place, avec ou sans dossier) : vous recevez
+une **note d'analyse juridique**. Elle présente le contexte, des solutions hiérarchisées, le niveau
+de norme et le vecteur, le droit transitoire, et ce que la commande exige sans l'avoir prévu.
+
 </td>
 </tr>
 </table>
@@ -244,6 +248,7 @@ Claude Code ou Cursor.
 | « Relis ce projet d'arrêté et dis-moi ce qui ne va pas : … » | **corrige** (fonction B) |
 | « Réécris proprement ce décret » | **corrige**, puis **rédige** les parties à reprendre |
 | « Ce projet de décret est-il légal ? Ne relève-t-il pas de la loi ? » · « Ce texte est-il opportun ? » · « Ce projet est-il bien rédigé ? » · « Analyse la cohérence de ce texte avec le droit existant » | **analyse** (fonction C) |
+| « Voici la commande du cabinet : fais une note sur le niveau de norme, le vecteur et les dispositions transitoires » | **note d'analyse juridique** (fonction C) |
 | « Dans quel ordre mettre les visas ? » · « Comment abroger un alinéa ? » | **répond** directement |
 
 ### Pour de meilleurs résultats
@@ -405,6 +410,7 @@ L'agent ne charge pas tout le guide d'un coup. Il lit la fiche de référence ut
 | [`typographie.md`](legistique-fr/references/typographie.md) | Règles typographiques du Journal officiel |
 | [`grille-de-relecture.md`](legistique-fr/references/grille-de-relecture.md) | Liste de contrôle ordonnée, avec niveaux de gravité |
 | [`analyse.md`](legistique-fr/references/analyse.md) | Analyse d'un texte en trois parties : nécessité (dont opportunité), niveau (norme, compétence, conformité), portée (caractère normatif, champ, cohérence, qualité rédactionnelle) |
+| [`note-analyse.md`](legistique-fr/references/note-analyse.md) | Note d'analyse juridique sur une commande : contexte, options hiérarchisées, niveau de norme, dépassement nécessaire de la commande, droit transitoire, rédaction claire |
 | [`amendements.md`](legistique-fr/references/amendements.md) | Amendements : chapeau (Assemblée, Sénat), pastillage, recevabilité, exposé sommaire, gage |
 | [`procedure-et-documents.md`](legistique-fr/references/procedure-et-documents.md) | Parcours selon la nature du texte, consultations obligatoires, trames d'étude et de fiche d'impact, exposé des motifs |
 | [`cas-types.md`](legistique-fr/references/cas-types.md) | Commandes récurrentes : conséquences d'une décision de justice, délégalisation, ordonnance, expérimentation, absence de texte nécessaire, commande sensible |

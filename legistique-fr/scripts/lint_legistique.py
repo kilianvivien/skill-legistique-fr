@@ -21,7 +21,8 @@ Deux familles de contrôles :
   absent ou mal placé, entrée en vigueur après l'article d'exécution, visas ou article d'exécution dans
   une loi, ordre des visas, dernière ligne avant « Décrète : » terminée par un point-virgule, décret ou
   arrêté sans formule d'ouverture ni visas, « susvisé » (code, loi, texte absent des visas, disposition
-  insérée), même article du texte modifié touché par plusieurs dispositions du projet.
+  insérée), même article du texte modifié touché par plusieurs dispositions du projet, article du
+  code général des collectivités territoriales écarté en Alsace-Moselle par l'article L. 2542-1.
 
 Sont admis comme article final : l'article d'exécution, l'article « responsables de l'application » d'une
 ordonnance, et « Le présent arrêté sera publié… » pour un arrêté signé par le ministre. Un extrait sans
@@ -65,6 +66,9 @@ RULES = [
      "formule proscrite : « ainsi rédigé »", "3.4.1", "R", {}),
     ("renvoi-relatif", r"\b(?:alinéa|article|paragraphe)s? (?:précédent|suivant)e?s?\b",
      "renvoi relatif : désigner l'alinéa ou l'article par son rang ou son numéro", "3.2.2", "R", {}),
+    ("contravention-generale", r"\bR\.\s?610-5\b",
+     "contravention générale des arrêtés de police : chercher d'abord une incrimination spéciale "
+     "et lire la classe dans la version en vigueur", "5.6", "R", {}),
     ("etc", r"\betc\b\.?", "« etc. » : énumérer de façon exhaustive ou employer une catégorie", "3.3.1", "R", {}),
     ("jorf", r"\bJORF\b|\bJ\.\s?O\.",
      "écrire « Journal officiel de la République française »", "annexe typo", "R", {}),
@@ -306,6 +310,12 @@ VISA_RANGS = [
     (13, "urgence", r"^vu l'urgence"),
 ]
 CHRONO = {4, 6, 7, 8}  # catégories classées par ordre chronologique
+# Droit local d'Alsace-Moselle : articles du titre Ier du livre II de la deuxième partie du CGCT que
+# l'article L. 2542-1 rend inapplicables aux communes de la Moselle, du Bas-Rhin et du Haut-Rhin
+# (version en vigueur depuis le 7 mars 2007).
+ALSACE_MOSELLE = re.compile(r"(?<!Meurthe-et-)\bMoselle\b|\b(?:Bas|Haut)-Rhin\b|\bAlsace\b"
+                            r"|\b(?:Strasbourg|Metz|Mulhouse|Colmar)\b")
+CGCT_ECARTES = re.compile(r"\bL\.?\s?(?:2212-[1-4]|2213-(?:[6-9]|21|26|27)|2214-[34]|2215-[14])(?![-\d])")
 
 
 def visa_rang(line):
@@ -532,6 +542,15 @@ def structure(text):
 
     # 5. Même article modifié par plusieurs dispositions du projet
     findings.extend(double_modification(articles))
+
+    # 6. Articles du CGCT écartés en Alsace-Moselle (article L. 2542-1) dans un texte qui y renvoie
+    if ALSACE_MOSELLE.search(text):
+        for i, line in enumerate(lines):
+            for m in CGCT_ECARTES.finditer(line):
+                findings.append(finding(i + 1, "structure-alsace-moselle", m.group(0), line.strip()[:90],
+                                        "Moselle, Bas-Rhin, Haut-Rhin : l'article L. 2542-1 du code général des "
+                                        "collectivités territoriales écarte cet article ; viser le droit local "
+                                        "(articles L. 2542-2 et suivants) ou le texte spécial", "3.7.1", "R"))
     return findings
 
 

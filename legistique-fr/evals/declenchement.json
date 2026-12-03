@@ -78,5 +78,9 @@
   {
     "requete": "Analyse ce contrat de bail : la clause de résiliation est-elle légale ?",
     "doit_declencher": false
+  },
+  {
+    "requete": "Voici la commande du cabinet et le dossier : fais-moi une note d'analyse juridique sur le niveau de norme, le vecteur et les dispositions transitoires pour mettre en place ces mesures.",
+    "doit_declencher": true
   }
 ]

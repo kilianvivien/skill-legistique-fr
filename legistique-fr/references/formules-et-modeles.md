@@ -260,19 +260,33 @@ Fait à …, le …
 
 - **Compétence** d'abord : maire ou préfet (police d'Etat, mesure qui excède une commune, carence du
   maire), compétence matérielle et territoriale ; un signataire autre que le préfet suppose le visa de
-  sa délégation.
+  sa délégation. Vérifier le régime du territoire avant de viser les pouvoirs de police du code
+  général des collectivités territoriales (Alsace-Moselle : `cas-types.md`, section 8) et le texte
+  spécial de la matière (manifestations : article L. 211-4 du code de la sécurité intérieure).
 - **Motivation en droit et en fait** (articles L. 211-2 et L. 211-5 du code des relations entre le
   public et l'administration) : viser précisément les textes, y compris les infractions, et décrire
   les circonstances. Les considérants portent la décision : c'est sur eux que statue le juge du
   référé.
+- **Faits** : chaque considérant de fait est daté, localisé et rattaché à sa source (rapport de
+  police, déclaration, précédents). « Considérant les risques de troubles graves à l'ordre public »
+  n'est pas une motivation. Si le dossier ne donne pas les faits, rédiger les considérants entre
+  crochets (« Considérant que [faits datés : …] ; ») et dire dans le verdict que l'arrêté n'est pas
+  signable en l'état.
 - **Proportionnalité** : une interdiction est un dernier recours ; un considérant dit pourquoi un
   encadrement ne suffit pas (forces de l'ordre indisponibles, lieu inconnu), et la mesure est limitée
-  dans le temps et l'espace.
+  dans le temps et l'espace. Le périmètre et la durée de l'article 1er correspondent à l'intitulé et
+  aux faits (une interdiction « sur le territoire de la commune » pour un risque localisé est
+  disproportionnée ; un intitulé plus large ou plus étroit que l'article est une incohérence).
+- **Dispositions pénales** : viser l'incrimination spéciale si elle existe (manifestation interdite :
+  article R. 644-4 du code pénal pour la participation, article 431-9 pour l'organisation), la
+  contravention générale de l'article R. 610-5 à défaut ; classe lue dans la version en vigueur.
 - **Procédure contradictoire** (article L. 121-1 du même code) pour une décision individuelle : la
   respecter ou dire pourquoi on y déroge (urgence, ordre public).
-- **Opposabilité** : notification à l'intéressé, publication au recueil des actes administratifs,
-  affichage s'il y a lieu ; voies et délais de recours, sans lesquels le délai de recours contentieux
-  ne court pas.
+- **Opposabilité et calendrier** : notification à l'intéressé, publication au recueil des actes
+  administratifs, affichage s'il y a lieu ; voies et délais de recours, sans lesquels le délai de
+  recours contentieux ne court pas. Prendre et publier la mesure assez tôt pour qu'un référé reste
+  possible avant l'événement. Interdiction d'une manifestation déclarée : notifier l'arrêté aux
+  déclarants (article L. 211-4 du code de la sécurité intérieure) et l'article d'exécution le prévoit.
 - Un article qui rappelle les peines encourues n'a pas de portée normative propre mais est d'usage ;
   le conserver en relecture.
 
