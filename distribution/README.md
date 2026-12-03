@@ -1,47 +1,39 @@
 # legistique-fr : installation
 
-Skill pour agents IA : rédaction et correction de textes normatifs français (loi, ordonnance, décret,
-arrêté, article de code) selon le Guide de légistique du Conseil d'Etat et du SGG.
+Assistant de légistique pour Claude, ChatGPT ou Mistral Vibe : rédiger, corriger et analyser une loi,
+un décret, un arrêté ou un amendement selon le Guide de légistique du Conseil d'Etat et du SGG.
 
-La skill suit le standard ouvert Agent Skills (https://agentskills.io) : elle fonctionne avec Claude,
-Codex, Mistral Vibe, Cursor, Gemini CLI, GitHub Copilot et tout agent compatible.
+Cette archive contient ce fichier et le dossier `legistique-fr/`, qui est la skill elle-même.
 
-Cette archive contient :
+## Claude (claude.ai, application de bureau)
 
-```
-README.md            ← ce fichier
-legistique-fr/       ← la skill (c'est ce dossier qu'il faut installer)
-├── SKILL.md
-└── references/      ← fiches de synthèse
-    └── guide/       ← texte intégral du Guide de légistique (101 fiches + index)
-```
+1. Paramètres → Capacités : activez « Exécution de code et création de fichiers ».
+2. Personnaliser → Skills → + → Créer une skill → Importer une skill.
+3. Sélectionnez l'archive `legistique-fr.zip` telle que vous l'avez téléchargée.
+4. Vérifiez que l'interrupteur de la skill est activé.
 
-Option : si votre agent peut consulter Légifrance, de préférence avec son navigateur intégré (Claude
-Desktop, Codex), sinon par recherche web ou par un serveur MCP Légifrance déjà configuré, la skill
-vérifie le droit en vigueur (articles modifiés, visas, renvois). Voir la section « Option : vérifier
-sur Légifrance » de la documentation complète.
+## ChatGPT (offres Business, Enterprise et Edu)
 
-Le dossier `references/guide/` reproduit le Guide de légistique publié sur Légifrance (licence
-etalab-2.0), converti automatiquement : seule la version publiée sur Légifrance fait foi.
+1. Plugins → onglet Skills → Ajouter (ou Créer) → Importer depuis votre ordinateur.
+2. Sélectionnez l'archive `legistique-fr.zip`.
 
-## Principe
+## Mistral Vibe (chat.mistral.ai, onglet Work)
 
-Installer la skill, c'est copier le dossier `legistique-fr/` dans le dossier de skills de votre agent.
-Le résultat attendu : `<dossier de skills>/legistique-fr/SKILL.md`.
+1. Contexte → Skills → Importer → Importer un dossier de skill.
+2. Choisissez le dossier `legistique-fr` de cette archive décompressée.
+3. Activez la skill.
 
-| Agent | Pour tous vos projets | Pour un seul projet |
-|---|---|---|
-| Codex (OpenAI) | `~/.agents/skills/` | `.agents/skills/` |
-| Mistral Vibe | `~/.vibe/skills/` ou `~/.agents/skills/` | `.vibe/skills/` ou `.agents/skills/` |
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
-| Cursor | `~/.cursor/skills/` ou `~/.agents/skills/` | `.cursor/skills/` ou `.agents/skills/` |
-| Gemini CLI | `~/.gemini/skills/` ou `~/.agents/skills/` | `.gemini/skills/` ou `.agents/skills/` |
-| GitHub Copilot | `~/.copilot/skills/` ou `~/.agents/skills/` | `.github/skills/` ou `.agents/skills/` |
+## Vérifier
 
-`~/.agents/skills/` est le dossier commun : une seule installation y sert à Codex, Mistral Vibe,
-Cursor, Gemini CLI et GitHub Copilot.
+Dans une nouvelle conversation : « Utilise la skill legistique-fr : dans quel ordre mettre les visas
+d'un décret ? ». Ensuite, la skill s'active d'elle-même dès que la demande porte sur un texte
+normatif.
 
-## Codex (OpenAI)
+## Agents en ligne de commande (Claude Code, Codex, Vibe, Cursor, Gemini CLI, Copilot…)
+
+Copiez le dossier `legistique-fr/` dans le dossier de skills de l'agent. `~/.agents/skills/` est
+reconnu par Codex, Mistral Vibe, Cursor, Gemini CLI et GitHub Copilot ; Claude Code utilise
+`~/.claude/skills/`.
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -51,56 +43,13 @@ mkdir -p ~/.agents/skills
 unzip legistique-fr.zip 'legistique-fr/*' -d ~/.agents/skills/
 ```
 
-Redémarrez Codex. Appel explicite : `$legistique-fr` dans un message, ou `/skills` pour la liste.
+Redémarrez l'agent. Appel explicite : `$legistique-fr` dans Codex, `/legistique-fr` ailleurs.
 
-## Mistral Vibe
+## À savoir
 
-```bash
-mkdir -p ~/.vibe/skills
-```
+Le dossier `references/guide/` reproduit le Guide de légistique publié sur Légifrance (licence
+etalab-2.0), converti automatiquement : seule la version publiée sur Légifrance fait foi. Relisez
+toujours le résultat.
 
-```bash
-unzip legistique-fr.zip 'legistique-fr/*' -d ~/.vibe/skills/
-```
-
-Relancez `vibe`. Les skills d'un projet (`.vibe/skills/` ou `.agents/skills/`) ne sont chargées que
-si le dossier du projet est un dossier de confiance.
-
-## Claude Code
-
-```bash
-mkdir -p ~/.claude/skills
-```
-
-```bash
-unzip legistique-fr.zip 'legistique-fr/*' -d ~/.claude/skills/
-```
-
-Redémarrez Claude Code. Appel explicite : `/legistique-fr`.
-
-## Claude.ai et application Claude (bureau, web)
-
-1. Ouvrir **Paramètres → Capacités** et vérifier que l'exécution de code est activée.
-2. Dans la rubrique **Skills**, choisir **Importer une skill** et sélectionner l'archive
-   `legistique-fr.zip`.
-3. Activer la skill `legistique-fr` dans la liste.
-
-Si l'import refuse l'archive, décompressez-la, puis compressez **uniquement le dossier
-`legistique-fr/`** et importez ce nouveau fichier.
-
-## Autres agents
-
-Décompressez le dossier `legistique-fr/` dans le dossier de skills indiqué par la documentation de
-votre agent (liste des agents compatibles : https://agentskills.io/clients). Dans le doute,
-`~/.agents/skills/` est reconnu par la plupart d'entre eux.
-
-## Utilisation
-
-La skill se déclenche d'elle-même dès qu'on demande de rédiger, relire ou corriger un texte
-normatif. Exemples :
-
-- « Fais un projet de décret à partir de cette note : … »
-- « Relis ce projet d'arrêté et dis-moi ce qui ne va pas : … »
-- « Comment rédiger l'abrogation d'un alinéa dans un code ? »
-
-Documentation complète et exemples : https://github.com/kilianvivien/skill-legistique-fr
+Documentation complète, aide en cas de difficulté et exemples :
+https://github.com/kilianvivien/skill-legistique-fr
