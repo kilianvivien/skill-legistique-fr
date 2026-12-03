@@ -158,7 +158,9 @@ c'est un choix à signaler.
 - **Norme spéciale d'abord.** Avant de viser une incrimination générale, chercher celle que le
   texte de la matière prévoit : la contravention générale de violation des arrêtés de police
   (article R. 610-5 du code pénal) ne sert qu'à défaut de texte spécial. La classe se lit dans la
-  version en vigueur, jamais de mémoire (voir section 8).
+  version en vigueur, jamais de mémoire (voir section 8). La réponse dit la recherche faite : quelle
+  incrimination spéciale a été cherchée, où, et avec quel résultat ; sans recherche possible, le
+  recours à la contravention générale est une hypothèse à vérifier, et le dire.
 
 ## 8. Régimes particuliers et normes spéciales
 

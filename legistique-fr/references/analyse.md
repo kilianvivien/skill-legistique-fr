@@ -8,6 +8,10 @@ Sources : Guide de légistique, fiches 1.1.1 (questions préalables), 1.1.2 (év
 au règlement), 3.6.1 (outre-mer), 3.8.1 à 3.8.3 (entrée en vigueur, situations en cours, abrogations),
 4.1.3 (droit de l'Union), 5.6 (sanctions), 5.10 (expérimentation).
 
+Cette fiche traite l'avis sur un texte rédigé. Pour une commande à analyser (mesures à mettre en
+place, réforme souhaitée), voir `note-analyse.md` : la note emprunte à cette fiche le raisonnement
+sur le niveau de norme (section 2.1) et sur l'application dans le temps (section 3.2).
+
 L'analyse ne corrige pas la rédaction : elle rend un **avis** sur le texte, comme le ferait un service
 juridique ou la section administrative qui l'examine. L'avis est construit sur les trois questions
 préalables de la légistique, **nécessité, niveau, portée**, dans cet ordre, et chaque partie se
@@ -352,9 +356,14 @@ l'effort d'abord.
 
 ```
 ## Synthèse
-(nature du texte et hypothèses ; 3 à 6 lignes ; une phrase de conclusion par partie : nécessité,
-niveau, portée ; puis le tableau)
-| Partie | Question | Appréciation | Principaux constats |
+(nature du texte et hypothèses ; 3 à 6 lignes ; puis trois lignes de conclusion, une par partie,
+chacune avec son statut :
+**Nécessité** : … (statut)
+**Niveau** : … (statut)
+**Portée** : … (statut)
+puis le tableau, où chaque appréciation porte son statut entre parenthèses, verdicts d'opportunité
+et qualité rédactionnelle compris)
+| Partie | Question | Appréciation (statut) | Principaux constats |
 |---|---|---|---|
 | Nécessité | Nécessité et proportionnalité | Satisfaisant / Réserves / Défaut sérieux / Non évaluable | … |
 | | Opportunité juridique | Opportun / Opportun sous réserves / Discutable / Inopportun en l'état | … |
@@ -389,7 +398,9 @@ Statut = Établi / Vérifié / Risque / À vérifier ; Gravité = Bloquant / Rec
 
 ## Recommandations
 (par ordre de priorité, les bloquants d'abord ; pour une disposition à reprendre, une proposition de
-rédaction courte ; proposer la fonction B pour une correction complète)
+rédaction courte ; proposer la fonction B pour une correction complète. Une recommandation qui
+repose sur une règle non lue (compétence d'une autorité, pouvoir existant) garde sa marque
+« À vérifier » : la synthèse et les recommandations n'affirment rien de plus que les constats)
 
 ## Points à vérifier
 (textes à lire, jurisprudence à rechercher, faits à confirmer : ce qui empêche de conclure)

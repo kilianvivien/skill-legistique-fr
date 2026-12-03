@@ -309,13 +309,13 @@ VISA_RANGS = [
     (12, "conseil des ministres", r"^le conseil des ministres entendu"),
     (13, "urgence", r"^vu l'urgence"),
 ]
-CHRONO = {4, 6, 7, 8}
+CHRONO = {4, 6, 7, 8}  # catégories classées par ordre chronologique
 # Droit local d'Alsace-Moselle : articles du titre Ier du livre II de la deuxième partie du CGCT que
 # l'article L. 2542-1 rend inapplicables aux communes de la Moselle, du Bas-Rhin et du Haut-Rhin
 # (version en vigueur depuis le 7 mars 2007).
 ALSACE_MOSELLE = re.compile(r"(?<!Meurthe-et-)\bMoselle\b|\b(?:Bas|Haut)-Rhin\b|\bAlsace\b"
                             r"|\b(?:Strasbourg|Metz|Mulhouse|Colmar)\b")
-CGCT_ECARTES = re.compile(r"\bL\.?\s?(?:2212-[1-4]|2213-(?:[6-9]|21|26|27)|2214-[34]|2215-[14])(?![-\d])")  # catégories classées par ordre chronologique
+CGCT_ECARTES = re.compile(r"\bL\.?\s?(?:2212-[1-4]|2213-(?:[6-9]|21|26|27)|2214-[34]|2215-[14])(?![-\d])")
 
 
 def visa_rang(line):
