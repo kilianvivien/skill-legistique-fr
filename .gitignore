@@ -11,6 +11,9 @@ legistique-fr-workspace/
 # Évaluations manuelles (réponses et rapports, non publiés)
 outputs/
 
+# Exercices d'entraînement (énoncés et dossiers des ateliers, non publiés)
+Exercices d'entrainementSkill/
+
 # macOS
 .DS_Store
 
