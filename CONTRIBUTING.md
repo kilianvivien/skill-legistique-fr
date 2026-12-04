@@ -26,6 +26,7 @@ L'agent ne charge pas tout le guide d'un coup. Il lit la fiche de référence ut
 | [`procedure-et-documents.md`](legistique-fr/references/procedure-et-documents.md) | Parcours selon la nature du texte, consultations obligatoires, trames d'étude et de fiche d'impact, exposé des motifs |
 | [`cas-types.md`](legistique-fr/references/cas-types.md) | Commandes récurrentes : conséquences d'une décision de justice, délégalisation, ordonnance, expérimentation, absence de texte nécessaire, commande sensible |
 | [`legifrance.md`](legistique-fr/references/legifrance.md) | Option : vérification du droit en vigueur, si l'agent a accès à Légifrance |
+| [`connecteur-mcp.md`](legistique-fr/references/connecteur-mcp.md) | Option : aide pour brancher un serveur MCP Légifrance (OpenLegi ou PISTE) |
 | [`guide/`](legistique-fr/references/guide/index.md) | **Texte intégral du guide**, une fiche par fichier, avec un index : source subsidiaire |
 | [`lint_legistique.py`](legistique-fr/scripts/lint_legistique.py) | Script : repère les fautes mécaniques (futur, « doit », sigles, « Article 1 »…) et de structure (numérotation, article d'exécution, ordre des visas, « susvisé », article modifié deux fois) ; liste les références citées |
 | [`redline_docx.py`](legistique-fr/scripts/redline_docx.py) | Script : produit un fichier Word, avec marques de révision pour une correction |

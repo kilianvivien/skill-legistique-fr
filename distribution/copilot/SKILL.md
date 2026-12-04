@@ -11,7 +11,7 @@ description: >-
   forme juridique » un texte normatif, même sans le mot « légistique ».
 license: MIT
 metadata:
-  version: "0.9.1"
+  version: "0.9.2"
   variante: "lite (Microsoft 365 Copilot)"
 ---
 
@@ -323,6 +323,7 @@ Lire le fichier utile au moment utile :
 | `references/procedure-et-documents.md` | Consultations, étude d'impact, exposé des motifs |
 | `references/cas-types.md` | Sanction, décision de justice, délégalisation, régimes particuliers |
 | `references/legifrance.md` | Versions applicables et vérification des références |
+| `references/connecteur-mcp.md` | Brancher un serveur MCP Légifrance (OpenLegi, PISTE) |
 
 `references/guide/` contient le texte intégral du guide (index : `references/guide/index.md`). Il
 ne sert qu'à préciser : repérer la fiche dans l'index, ne lire que la section utile, citer la fiche.

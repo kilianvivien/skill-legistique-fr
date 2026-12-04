@@ -14,7 +14,7 @@ description: >-
   regulatory drafting and review (legistics).
 license: MIT
 metadata:
-  version: "0.9.1"
+  version: "0.9.2"
 ---
 
 # Légistique française
@@ -766,6 +766,7 @@ toujours par ces fiches de synthèse.
 | `references/procedure-et-documents.md` | Parcours selon la nature du texte, repérage des consultations obligatoires, trames d'étude d'impact, de fiche d'impact, d'exposé des motifs et de rapport de présentation | Texte nouveau (fin de fonction A) ; demande de document d'accompagnement ou de procédure |
 | `references/cas-types.md` | Décision de justice, sanction, délégalisation, modification d'une ordonnance, expérimentation, nécessité d'un texte, commande politique sensible, régimes particuliers et normes spéciales | Dès que la qualification révèle l'un de ces cas, avant de rédiger |
 | `references/legifrance.md` | Versions applicables, consultation des sources officielles et statut des références | Texte modificatif, visas, renvois et références déterminantes à éclaircir |
+| `references/connecteur-mcp.md` | Brancher un serveur MCP Légifrance (connecteur OpenLegi ou serveur PISTE) : étapes par application, test, dépannage, sécurité du jeton | Demande d'aide pour donner à l'agent un accès à Légifrance, ou branchement qui échoue |
 | `scripts/lint_legistique.py` | Contrôle automatique des fautes mécaniques et de structure ; liste des références citées (`--refs`) | Fonction B étape 1, fin de fonction A, section « Références citées » |
 | `scripts/redline_docx.py` | Fichier Word avec marques de révision (ou document propre) | Quand l'utilisateur demande un fichier Word |
 

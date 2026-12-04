@@ -307,13 +307,33 @@ rédaction en vigueur des articles modifiés et vérifier visas et renvois. Rien
 simplement l'assistant à consulter legifrance.gouv.fr. Elle ajoute alors un tableau « Vérifications
 sur Légifrance » à sa réponse.
 
+Pour un accès plus complet, vous pouvez brancher le connecteur [OpenLegi](https://www.openlegi.fr),
+qui donne à l'assistant un accès direct à la base Légifrance (détails ci-dessous). Demandez-lui de
+vous guider : la skill connaît les étapes.
+
 <details>
 <summary><b>Pour les développeurs : brancher l'API Légifrance (facultatif)</b></summary>
 
 <br>
 
 La skill utilise le premier accès disponible : navigateur de l'agent, puis recherche web limitée à
-`site:legifrance.gouv.fr`, puis un serveur MCP Légifrance s'il est déjà configuré. Pour ce dernier :
+`site:legifrance.gouv.fr`, puis un serveur MCP Légifrance s'il est déjà configuré. Deux façons de
+brancher ce dernier :
+
+**A. Connecteur hébergé [OpenLegi](https://www.openlegi.fr)** (rien à installer, fonctionne aussi
+depuis Claude.ai sur le web et ChatGPT) :
+
+1. Créez un compte OpenLegi (l'accès de base à Légifrance est gratuit, avec un quota partagé).
+2. Ajoutez un connecteur personnalisé à l'adresse `https://mcp.openlegi.fr/legifrance/mcp` et
+   connectez-vous lorsque l'application le demande (OAuth). Suivez la
+   [documentation d'OpenLegi](https://www.openlegi.fr/documentation/) pour votre application.
+3. Pour Claude Code, avec le jeton personnel de votre tableau de bord OpenLegi :
+
+```bash
+claude mcp add --transport http openlegi https://mcp.openlegi.fr/legifrance/mcp --header "Authorization: Bearer VOTRE_JETON"
+```
+
+**B. Serveur installé par vous, avec vos clés PISTE** :
 
 1. Créez un compte sur [PISTE](https://piste.gouv.fr) et abonnez-vous à l'API Légifrance (gratuit).
 2. Installez un serveur MCP Légifrance, par exemple
@@ -324,9 +344,13 @@ La skill utilise le premier accès disponible : navigateur de l'agent, puis rech
 claude mcp add --transport http legifrance http://localhost:6502/mcp
 ```
 
-Ces serveurs sont des projets tiers, non officiels. Un serveur local n'est pas joignable depuis
-Claude.ai sur le web. Les consignes de la skill sont dans
-[`legifrance.md`](legistique-fr/references/legifrance.md).
+Ces serveurs sont des projets tiers, non officiels : seul le texte publié sur Légifrance fait foi.
+Ils ne donnent que la version en vigueur, et la skill y ouvre la page Légifrance pour une version
+datée ou une citation décisive. Un serveur local n'est pas joignable depuis Claude.ai sur le web.
+Les consignes de la skill sont dans [`legifrance.md`](legistique-fr/references/legifrance.md).
+Vous pouvez aussi demander à l'assistant de vous guider pas à pas : il suit alors
+[`connecteur-mcp.md`](legistique-fr/references/connecteur-mcp.md) (étapes par application, test et
+dépannage).
 
 </details>
 
@@ -346,6 +370,26 @@ obtenue et la règle non respectée (avec la fiche du guide si possible). Pour m
 - Un cours de légistique reprenant l'essentiel du guide.
 
 Les fichiers PDF sources ne sont pas redistribués dans ce dépôt.
+
+## 🙏 Crédits
+
+La vérification sur Légifrance s'appuie, quand ils sont branchés, sur des services tiers que ce
+dépôt ne redistribue pas et qui ne sont pas affiliés à la skill :
+
+- [**OpenLegi**](https://www.openlegi.fr) : serveur MCP hébergé donnant aux assistants un accès aux
+  sources juridiques françaises par l'API Légifrance
+  ([documentation](https://www.openlegi.fr/documentation/),
+  [liste des outils](https://www.openlegi.fr/documentation/outils/liste-des-outils/),
+  [limitations connues](https://www.openlegi.fr/documentation/demarrage-rapide/limitations-connues/)).
+  Les consignes de la skill sur ses outils et ses limites reprennent sa documentation.
+- [**mcp-legifrance**](https://github.com/Ktulu-Analog/mcp-legifrance) : serveur MCP à installer
+  soi-même avec ses clés PISTE.
+- [**PISTE**](https://piste.gouv.fr) : plateforme de l'État qui donne accès à l'API Légifrance de la
+  [DILA](https://www.dila.premier-ministre.gouv.fr).
+- [**Légifrance**](https://www.legifrance.gouv.fr) : seule source qui fait foi pour les textes cités.
+
+Ces services relèvent de leurs propres conditions d'utilisation ; OpenLegi et mcp-legifrance ne sont
+pas des services officiels.
 
 ## Licence
 
