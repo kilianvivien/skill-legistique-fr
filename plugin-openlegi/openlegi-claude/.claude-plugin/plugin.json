@@ -1,11 +1,20 @@
 {
   "name": "openlegi",
-  "version": "0.1.0",
-  "description": "Recherche juridique, veille du Journal officiel et vérification de versions d'articles sur Légifrance via le serveur MCP OpenLegi. Conçu pour alimenter la skill legistique-fr.",
+  "version": "0.2.0",
+  "description": "Plugin indépendant, non officiel, qui n'est ni publié ni validé par OpenLegi : recherche juridique, veille du Journal officiel et vérification d'articles sur Légifrance au moyen du serveur MCP OpenLegi, pour alimenter la skill legistique-fr.",
   "author": {
     "name": "Kilian Vivien"
   },
-  "homepage": "https://www.openlegi.fr/documentation/",
+  "homepage": "https://github.com/kilianvivien/skill-legistique-fr/tree/main/plugin-openlegi/openlegi-claude",
   "license": "MIT",
-  "keywords": ["legifrance", "jorf", "droit", "legistique", "openlegi", "mcp"]
+  "keywords": [
+    "legifrance",
+    "jorf",
+    "droit",
+    "legistique",
+    "openlegi",
+    "mcp"
+  ],
+  "repository": "https://github.com/kilianvivien/skill-legistique-fr",
+  "privacyPolicyUrl": "https://www.openlegi.fr/documentation/legal/politique-de-confidentialite/"
 }

@@ -311,9 +311,10 @@ Pour un accès plus complet, vous pouvez brancher le connecteur [OpenLegi](https
 qui donne à l'assistant un accès direct à la base Légifrance (détails ci-dessous). Demandez-lui de
 vous guider : la skill connaît les étapes.
 
-Pour Claude, le **plugin OpenLegi** branche ce connecteur et ajoute trois outils qui alimentent la
-skill : une note de recherche juridique sourcée, une veille du Journal officiel et la vérification
-d'un article (texte exact, état, version).
+Pour Claude, un **plugin OpenLegi non officiel**, écrit pour ce dépôt (il n'est ni publié ni validé
+par OpenLegi), branche ce connecteur et ajoute trois outils qui alimentent la skill : une note de
+recherche juridique sourcée, une veille du Journal officiel et la vérification d'un article (texte
+exact, état, version).
 👉 **[Télécharger `openlegi-claude.zip`](https://github.com/kilianvivien/skill-legistique-fr/releases/latest/download/openlegi-claude.zip)**,
 ou, dans Claude Code :
 
@@ -340,7 +341,7 @@ depuis Claude.ai sur le web et ChatGPT) :
 2. Ajoutez un connecteur personnalisé à l'adresse `https://mcp.openlegi.fr/legifrance/mcp` et
    connectez-vous lorsque l'application le demande (OAuth). Suivez la
    [documentation d'OpenLegi](https://www.openlegi.fr/documentation/) pour votre application.
-3. Pour Claude Code, avec le plugin OpenLegi (ci-dessus) ou, sans plugin, avec le jeton personnel
+3. Pour Claude Code, avec le plugin non officiel de ce dépôt (ci-dessus) ou, sans plugin, avec le jeton personnel
    de votre tableau de bord OpenLegi :
 
 ```bash
@@ -405,9 +406,10 @@ dépôt ne redistribue pas et qui ne sont pas affiliés à la skill :
 Ces services relèvent de leurs propres conditions d'utilisation ; OpenLegi et mcp-legifrance ne sont
 pas des services officiels.
 
-Le [plugin OpenLegi pour Claude](plugin-openlegi/openlegi-claude/README.md) est écrit pour ce dépôt
-et distribué sous la même licence MIT. Il utilise le serveur OpenLegi, mais n'est ni publié ni
-validé par OpenLegi.
+Le [plugin OpenLegi pour Claude](plugin-openlegi/openlegi-claude/README.md) est un projet
+indépendant, écrit pour ce dépôt et distribué sous la même licence MIT. Il utilise le serveur
+OpenLegi, mais n'est ni publié, ni validé, ni maintenu par OpenLegi ; son nom désigne le service
+qu'il interroge, pas son auteur.
 
 ## Licence
 

@@ -116,7 +116,7 @@ demande n'appelle pas.
   entier). Une décision se cherche avec l'outil de recherche de sa juridiction, puis se lit avec
   l'outil `get_decision_…` correspondant ; ces outils et ceux d'EUR-Lex ne servent que s'ils sont
   disponibles dans l'offre de l'utilisateur.
-- Si le plugin OpenLegi est installé, sa skill `version-article` fait la vérification d'un article
+- Si le plugin OpenLegi du dépôt skill-legistique-fr (non officiel) est installé, sa skill `version-article` fait la vérification d'un article
   selon les mêmes règles ; reprendre son résultat tel quel dans « Références citées ».
 - Avec OpenLegi, dans un résultat d'article, relever « Identifiant article » (LEGIARTI de la version lue), « Date
   début vigueur » (date de cette version), « État juridique » et le lien Légifrance. La rubrique

@@ -1,4 +1,11 @@
-# Plugin OpenLegi
+# Plugin OpenLegi (non officiel)
+
+> [!NOTE]
+> Plugin indépendant, écrit par Kilian Vivien pour le dépôt
+> [skill-legistique-fr](https://github.com/kilianvivien/skill-legistique-fr) (licence MIT). Il
+> utilise le serveur MCP public d'[OpenLegi](https://www.openlegi.fr), mais n'est ni publié, ni
+> validé, ni maintenu par OpenLegi. Pour une question sur ce plugin, ouvrir une issue sur ce dépôt ;
+> pour une question sur le service OpenLegi (compte, jeton, quota), voir sa documentation.
 
 Accès aux sources officielles du droit français (Légifrance) via le serveur MCP OpenLegi, et trois
 skills qui alimentent la skill `legistique-fr`.
@@ -28,6 +35,15 @@ ou analyser un texte normatif (`references/conventions-openlegi.md`).
 
 Installer aussi la skill `legistique-fr` (même dépôt), à laquelle les trois skills passent la main.
 
+**Remplacer une version précédente** : dans Claude Code, `/plugin marketplace update
+skill-legistique-fr` puis `/plugin update openlegi@skill-legistique-fr`. Dans les autres
+applications, supprimer l'ancien plugin puis importer la nouvelle archive. Une ancienne archive
+contenant un jeton écrit en dur est à supprimer, et ce jeton à régénérer.
+
+Sur Claude.ai (web), le plugin ne peut pas lire de variable d'environnement : son serveur
+`openlegi-legifrance` y échoue. Ajouter OpenLegi comme connecteur personnalisé (OAuth, voir plus bas)
+et désactiver le serveur du plugin ; les trois skills utilisent les outils du connecteur.
+
 ## Configuration
 
 Le plugin déclare le serveur `openlegi-legifrance` (`https://mcp.openlegi.fr/legifrance/mcp`), avec
@@ -51,5 +67,7 @@ Services supplémentaires (sur abonnement OpenLegi) à ajouter dans `.mcp.json` 
 - Le serveur renvoie la version **en vigueur** ; une version à une autre date se lit sur
   Légifrance (navigateur, `/AAAA-MM-JJ`).
 - OpenLegi est un service tiers non officiel ; seule la publication au Journal officiel fait foi.
+- Confidentialité : le plugin ne collecte rien lui-même ; les requêtes partent vers le serveur
+  OpenLegi, régi par la [politique de confidentialité d'OpenLegi](https://www.openlegi.fr/documentation/legal/politique-de-confidentialite/).
 - Ce plugin est écrit pour le dépôt skill-legistique-fr (licence MIT). Il utilise le serveur
   OpenLegi, mais n'est ni publié ni validé par OpenLegi.

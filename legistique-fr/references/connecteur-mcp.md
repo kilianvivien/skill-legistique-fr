@@ -32,8 +32,9 @@ d'écart. Ne pas inventer d'intitulé de menu.
      Si l'application demande un identifiant client, prendre celui que la documentation d'OpenLegi
      indique pour cette application, et laisser le secret vide. Les connecteurs personnalisés de
      Claude demandent un abonnement payant.
-   - **Claude Code, avec le plugin OpenLegi** (déclare le serveur et ajoute trois skills : recherche
-     juridique, veille du Journal officiel, vérification d'article) :
+   - **Claude Code, avec le plugin OpenLegi du dépôt skill-legistique-fr** (non officiel : ni publié
+     ni validé par OpenLegi ; déclare le serveur et ajoute trois skills : recherche juridique, veille
+     du Journal officiel, vérification d'article) :
 
      ```
      /plugin install openlegi --marketplace kilianvivien/skill-legistique-fr

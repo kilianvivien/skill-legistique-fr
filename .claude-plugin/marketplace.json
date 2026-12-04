@@ -8,7 +8,7 @@
     {
       "name": "openlegi",
       "source": "./plugin-openlegi/openlegi-claude",
-      "description": "Recherche juridique, veille du Journal officiel et vérification d'articles sur Légifrance via le serveur MCP OpenLegi, pour alimenter la skill legistique-fr."
+      "description": "Plugin indépendant, non officiel, qui n'est ni publié ni validé par OpenLegi : recherche juridique, veille du Journal officiel et vérification d'articles sur Légifrance au moyen du serveur MCP OpenLegi, pour alimenter la skill legistique-fr."
     }
   ]
 }

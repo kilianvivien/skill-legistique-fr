@@ -14,7 +14,7 @@ description: >-
   regulatory drafting and review (legistics).
 license: MIT
 metadata:
-  version: "0.9.3"
+  version: "0.9.4"
 ---
 
 # Légistique française
