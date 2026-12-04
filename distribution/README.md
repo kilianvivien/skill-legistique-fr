@@ -23,6 +23,12 @@ Cette archive contient ce fichier et le dossier `legistique-fr/`, qui est la ski
 2. Choisissez le dossier `legistique-fr` de cette archive décompressée.
 3. Activez la skill.
 
+## Microsoft 365 Copilot
+
+Copilot limite les instructions d'une skill à 30 000 caractères : cette archive ne passe pas.
+Téléchargez plutôt `legistique-fr-copilot.zip` (variante allégée) sur la page des releases, puis,
+dans Copilot, ouvrez la page des plug-ins → Charger la compétence, et sélectionnez cette archive.
+
 ## Vérifier
 
 Dans une nouvelle conversation : « Utilise la skill legistique-fr : dans quel ordre mettre les visas

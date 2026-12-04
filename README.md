@@ -107,6 +107,25 @@ ajoutez le dossier `references`.
 
 </details>
 
+<details>
+<summary><b>Microsoft 365 Copilot</b> · variante allégée</summary>
+
+<br>
+
+Copilot refuse les skills dont les instructions dépassent 30 000 caractères : celles de la skill
+complète sont plus longues. Une variante allégée lui est réservée.
+
+1. Téléchargez **[`legistique-fr-copilot.zip`](https://github.com/kilianvivien/skill-legistique-fr/releases/latest/download/legistique-fr-copilot.zip)**
+   au lieu de `legistique-fr.zip`.
+2. Dans Copilot, ouvrez la page des plug-ins, puis **Charger la compétence**.
+3. Sélectionnez `legistique-fr-copilot.zip` et cliquez sur **Charger**.
+
+La variante condense les consignes et renvoie, pour le détail, aux instructions complètes jointes
+dans l'archive. Les résultats peuvent être un peu moins fins qu'avec la skill complète ; cette
+variante n'a pas été passée aux évaluations.
+
+</details>
+
 ### Étape 3 : vérifier que ça marche
 
 Ouvrez une nouvelle conversation et écrivez par exemple :
