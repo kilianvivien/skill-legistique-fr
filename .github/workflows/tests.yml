@@ -56,3 +56,8 @@ jobs:
           grep -q "legistique-fr/SKILL.md" contenu.txt
           grep -q "legistique-fr/references/amendements.md" contenu.txt
           ! grep -E "evals/|__pycache__|\.pyc" contenu.txt
+          unzip -l legistique-fr-copilot.zip > copilot.txt
+          grep -q "legistique-fr/SKILL.md" copilot.txt
+          grep -q "legistique-fr/references/instructions-completes.md" copilot.txt
+          ! grep -E "evals/|__pycache__|\.pyc" copilot.txt
+          test "$(unzip -p legistique-fr-copilot.zip legistique-fr/SKILL.md | wc -m)" -le 30000

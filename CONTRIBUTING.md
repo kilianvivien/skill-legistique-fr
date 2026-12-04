@@ -54,10 +54,11 @@ skill-legistique-fr/
 ├── exemples/                 sorties complètes produites par la skill
 ├── distribution/
 │   ├── README.md             README d'installation inclus dans l'archive
+│   ├── copilot/SKILL.md      SKILL.md allégé de la variante Microsoft 365 Copilot
 │   └── notes/                notes de chaque release (vX.Y.Z.md)
 ├── .github/workflows/        intégration continue (tests, archive) et publication des releases
 └── scripts/
-    ├── build-zip.sh          construit legistique-fr.zip et legistique-fr.skill
+    ├── build-zip.sh          construit les archives (.zip, .skill, variante Copilot)
     ├── run_evals.py          lance les evals et les fait noter par un juge
     ├── evals_agents.py       evals par sous-agents Claude Code, notées par Codex
     └── convert-guide.py      régénère references/guide/ depuis le PDF du guide
@@ -117,10 +118,18 @@ Pour reconstruire les archives après une modification :
 ./scripts/build-zip.sh
 ```
 
-Pour publier une version : mettez à jour `version` dans `legistique-fr/SKILL.md`, rédigez
+**Variante Copilot.** Microsoft 365 Copilot refuse une skill dont les instructions dépassent
+30 000 caractères. `build-zip.sh` construit donc aussi `legistique-fr-copilot.zip` : le SKILL.md
+allégé de `distribution/copilot/SKILL.md` remplace celui de la skill, dont le texte intégral devient
+`references/instructions-completes.md`. Quand une règle importante change dans
+`legistique-fr/SKILL.md`, reportez-la dans la version allégée si elle doit s'appliquer sans lecture
+du fichier complet ; les tests vérifient la taille, la version et les chemins cités.
+
+Pour publier une version : mettez à jour `version` dans `legistique-fr/SKILL.md` et dans
+`distribution/copilot/SKILL.md`, rédigez
 `distribution/notes/vX.Y.Z.md` (première ligne `# titre de la release`, puis les notes), fusionnez dans
 `main`, puis poussez l'étiquette. Le workflow `release.yml` vérifie que l'étiquette correspond à la
-version, construit les deux archives et publie la release. Il ne relance pas les tests : attendez
+version, construit les archives et publie la release. Il ne relance pas les tests : attendez
 qu'ils passent sur `main` avant de pousser l'étiquette.
 
 ```bash

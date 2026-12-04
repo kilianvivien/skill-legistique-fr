@@ -1,6 +1,7 @@
 name: Release
 
-# Publier une version : mettre à jour la version dans legistique-fr/SKILL.md, écrire
+# Publier une version : mettre à jour la version dans legistique-fr/SKILL.md et dans
+# distribution/copilot/SKILL.md (variante allégée pour Copilot), écrire
 # distribution/notes/vX.Y.Z.md (première ligne « # titre », puis les notes), fusionner dans main,
 # attendre que les tests passent sur main (ils ne sont pas relancés ici), puis pousser l'étiquette :
 # git tag vX.Y.Z && git push origin vX.Y.Z
@@ -57,4 +58,4 @@ jobs:
           else
             set -- --title "$TAG" --generate-notes
           fi
-          gh release create "$TAG" legistique-fr.zip legistique-fr.skill --target "$GITHUB_SHA" "$@"
+          gh release create "$TAG" legistique-fr.zip legistique-fr.skill legistique-fr-copilot.zip --target "$GITHUB_SHA" "$@"

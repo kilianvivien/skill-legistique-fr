@@ -85,6 +85,54 @@ class Fichiers(unittest.TestCase):
                 self.assertIn(grav, {"B", "R", "S"})
 
 
+class VarianteCopilot(unittest.TestCase):
+    """distribution/copilot/SKILL.md : version allégée pour Microsoft 365 Copilot (30 000 caractères au plus)."""
+
+    LITE = ROOT / "distribution" / "copilot" / "SKILL.md"
+    # Fichier produit par scripts/build-zip.sh dans l'archive Copilot
+    GENERES = {"references/instructions-completes.md"}
+
+    def texte(self):
+        return self.LITE.read_text(encoding="utf-8")
+
+    def test_taille(self):
+        text = self.texte()
+        # Limite de Copilot : 30 000 caractères ; marge, en caractères comme en octets
+        self.assertLessEqual(len(text), 28000)
+        self.assertLessEqual(len(text.encode("utf-8")), 28000)
+
+    def test_en_tete_et_version(self):
+        text = self.texte()
+        head = re.match(r"^---\n(.*?)\n---\n", text, re.S).group(1)
+        self.assertEqual(re.search(r"^name: (.+)$", head, re.M).group(1).strip(), SKILL.name)
+        desc = " ".join(re.search(r"^description: >-\n((?:  .*\n?)+)", head, re.M).group(1).split())
+        self.assertLessEqual(len(desc), 1024)
+        version = re.search(r'version: "(.+)"', head).group(1)
+        _, _, head_complet = frontmatter()
+        self.assertEqual(version, re.search(r'version: "(.+)"', head_complet).group(1),
+                         "la version de la variante Copilot doit suivre celle de la skill")
+
+    def test_chemins_cites(self):
+        chemins = set(re.findall(r"`((?:references|scripts)/[^`\s]+)`", self.texte()))
+        self.assertIn("references/instructions-completes.md", chemins)
+        for c in chemins - self.GENERES:
+            with self.subTest(chemin=c):
+                self.assertTrue((SKILL / c.rstrip("/")).exists(), c)
+
+    def test_fiches_citees_existent(self):
+        ids = fiches_du_guide()
+        for groupe in re.findall(r"\bfiches? ((?:\d+(?:\.\d+)+(?:,| et| à|\s)*)+)", self.texte()):
+            for fiche in re.findall(r"\d+(?:\.\d+)+", groupe):
+                with self.subTest(fiche=fiche):
+                    self.assertIn(fiche, ids)
+
+    def test_sections_du_livrable(self):
+        text = self.texte()
+        for titre in ["## Contrôle de fond avant de livrer", "## Références citées", "## Garde-fous",
+                      "## Fonction A", "## Fonction B", "## Fonction C"]:
+            self.assertIn(titre, text)
+
+
 class Evals(unittest.TestCase):
 
     def test_evals(self):
