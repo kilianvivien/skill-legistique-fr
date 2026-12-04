@@ -1,0 +1,11 @@
+{
+  "name": "openlegi",
+  "version": "0.1.0",
+  "description": "Recherche juridique, veille du Journal officiel et vérification de versions d'articles sur Légifrance via le serveur MCP OpenLegi. Conçu pour alimenter la skill legistique-fr.",
+  "author": {
+    "name": "Kilian Vivien"
+  },
+  "homepage": "https://www.openlegi.fr/documentation/",
+  "license": "MIT",
+  "keywords": ["legifrance", "jorf", "droit", "legistique", "openlegi", "mcp"]
+}

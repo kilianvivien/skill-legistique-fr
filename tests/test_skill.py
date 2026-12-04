@@ -133,6 +133,35 @@ class VarianteCopilot(unittest.TestCase):
             self.assertIn(titre, text)
 
 
+class PluginOpenLegi(unittest.TestCase):
+    """plugin-openlegi/openlegi-claude : manifeste valide, jeton jamais écrit en dur."""
+
+    PLUGIN = ROOT / "plugin-openlegi" / "openlegi-claude"
+
+    def test_manifestes(self):
+        manifeste = json.loads((self.PLUGIN / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifeste["name"], "openlegi")
+        catalogue = json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
+        sources = {p["name"]: p["source"] for p in catalogue["plugins"]}
+        self.assertEqual(sources["openlegi"], "./plugin-openlegi/openlegi-claude")
+
+    def test_jeton_par_variable(self):
+        serveurs = json.loads((self.PLUGIN / ".mcp.json").read_text(encoding="utf-8"))["mcpServers"]
+        for nom, serveur in serveurs.items():
+            for entete, valeur in serveur.get("headers", {}).items():
+                with self.subTest(serveur=nom, entete=entete):
+                    self.assertRegex(valeur, r"^Bearer \$\{[A-Z][A-Z0-9_]*\}$",
+                                     "jeton à passer par une variable d'environnement, jamais en dur")
+
+    def test_skills_du_plugin(self):
+        for skill in (self.PLUGIN / "skills").iterdir():
+            if skill.is_dir():
+                with self.subTest(skill=skill.name):
+                    text = (skill / "SKILL.md").read_text(encoding="utf-8")
+                    self.assertRegex(text, rf"^---\nname: {skill.name}\n")
+                    self.assertIn("conventions-openlegi.md", text)
+
+
 class Evals(unittest.TestCase):
 
     def test_evals(self):

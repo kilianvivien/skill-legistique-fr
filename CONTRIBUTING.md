@@ -51,6 +51,10 @@ skill-legistique-fr/
 │   └── evals/
 │       ├── evals.json        cas de test, avec leurs critères de réussite
 │       └── declenchement.json  requêtes qui doivent (ou non) déclencher la skill
+├── plugin-openlegi/
+│   └── openlegi-claude/      plugin Claude OpenLegi (serveur MCP + trois skills)
+├── .claude-plugin/
+│   └── marketplace.json      catalogue de plugins (installation par /plugin install)
 ├── tests/                    tests des scripts et de la cohérence de la skill
 ├── exemples/                 sorties complètes produites par la skill
 ├── distribution/
@@ -59,7 +63,7 @@ skill-legistique-fr/
 │   └── notes/                notes de chaque release (vX.Y.Z.md)
 ├── .github/workflows/        intégration continue (tests, archive) et publication des releases
 └── scripts/
-    ├── build-zip.sh          construit les archives (.zip, .skill, variante Copilot)
+    ├── build-zip.sh          construit les archives (.zip, .skill, variante Copilot, plugin OpenLegi)
     ├── run_evals.py          lance les evals et les fait noter par un juge
     ├── evals_agents.py       evals par sous-agents Claude Code, notées par Codex
     └── convert-guide.py      régénère references/guide/ depuis le PDF du guide

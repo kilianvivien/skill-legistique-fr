@@ -11,7 +11,7 @@ description: >-
   forme juridique » un texte normatif, même sans le mot « légistique ».
 license: MIT
 metadata:
-  version: "0.9.2"
+  version: "0.9.3"
   variante: "lite (Microsoft 365 Copilot)"
 ---
 

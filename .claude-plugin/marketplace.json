@@ -1,0 +1,14 @@
+{
+  "name": "skill-legistique-fr",
+  "owner": {
+    "name": "Kilian Vivien"
+  },
+  "description": "Plugins compagnons de la skill legistique-fr (légistique française).",
+  "plugins": [
+    {
+      "name": "openlegi",
+      "source": "./plugin-openlegi/openlegi-claude",
+      "description": "Recherche juridique, veille du Journal officiel et vérification d'articles sur Légifrance via le serveur MCP OpenLegi, pour alimenter la skill legistique-fr."
+    }
+  ]
+}

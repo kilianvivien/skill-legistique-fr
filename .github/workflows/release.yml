@@ -58,4 +58,4 @@ jobs:
           else
             set -- --title "$TAG" --generate-notes
           fi
-          gh release create "$TAG" legistique-fr.zip legistique-fr.skill legistique-fr-copilot.zip --target "$GITHUB_SHA" "$@"
+          gh release create "$TAG" legistique-fr.zip legistique-fr.skill legistique-fr-copilot.zip openlegi-claude.zip --target "$GITHUB_SHA" "$@"

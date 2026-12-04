@@ -32,7 +32,18 @@ d'écart. Ne pas inventer d'intitulé de menu.
      Si l'application demande un identifiant client, prendre celui que la documentation d'OpenLegi
      indique pour cette application, et laisser le secret vide. Les connecteurs personnalisés de
      Claude demandent un abonnement payant.
-   - **Claude Code** :
+   - **Claude Code, avec le plugin OpenLegi** (déclare le serveur et ajoute trois skills : recherche
+     juridique, veille du Journal officiel, vérification d'article) :
+
+     ```
+     /plugin install openlegi --marketplace kilianvivien/skill-legistique-fr
+     ```
+
+     Placer ensuite le jeton dans la variable d'environnement `OPENLEGI_TOKEN` (par exemple
+     `export OPENLEGI_TOKEN="…"` dans `~/.zshrc`, saisi par l'utilisateur lui-même) et relancer
+     Claude Code. Le plugin existe aussi en archive (`openlegi-claude.zip`) sur la page des
+     versions du dépôt, pour les applications qui importent un plugin.
+   - **Claude Code, sans plugin** :
 
      ```bash
      claude mcp add --transport http openlegi https://mcp.openlegi.fr/legifrance/mcp --header "Authorization: Bearer VOTRE_JETON"
@@ -92,9 +103,9 @@ Après redémarrage, dans une nouvelle conversation :
 | Symptôme | Que vérifier |
 |---|---|
 | Aucun outil visible | Application non relancée complètement ; connecteur non activé dans la conversation ; fichier de configuration mal formé (virgule, accolade) |
-| Erreur 401 ou « non autorisé » | Jeton absent, mal copié (sans « Bearer ») ou régénéré depuis ; reconnecter le connecteur OAuth |
+| Erreur 401 ou « non autorisé » | Jeton absent, mal copié (sans « Bearer ») ou régénéré depuis ; avec le plugin, variable `OPENLEGI_TOKEN` non définie dans l'environnement de l'application ; reconnecter le connecteur OAuth |
 | Le serveur ne répond pas | État du service : https://mcp.openlegi.fr/health ; serveur local (voie B) non lancé ou autre port |
-| Résultats vides | Nom du code inexact (lister les codes avec `lister_codes_juridiques`) ; numéro écrit avec espace ou point ; mode de recherche trop strict |
+| Résultats vides | Nom du code inexact (lister les codes avec `lister_codes_juridiques`) ; mode de recherche trop strict (moins de mots, ou `type_recherche: "UN_DES_MOTS"`) |
 | Erreur de quota | Quota partagé atteint : attendre, ou déclarer ses propres clés PISTE |
 | Claude.ai sur le web ne voit pas le serveur | Un serveur local (voie B) n'est pas joignable depuis le web : utiliser la voie A |
 
